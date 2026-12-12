@@ -26,9 +26,38 @@ function decodeHtmlEntities(text) {
     '&#8221;': '"',
     '&hellip;': '...',
     '&#8230;': '...',
+    '&#8211;': '–',
+    '&#8212;': '—',
+    '&#038;': '&',
+    '&#039;': "'",
     '&nbsp;': ' '
   };
   return text.replace(/&[#\w]+;/g, match => entities[match] || match);
+}
+
+// SEO titles that are still over ~65 characters in AIOSEO. Shorter versions
+// from the site audit; remove an entry once the title is fixed in WordPress.
+const SEO_TITLE_OVERRIDES = {
+  'ai-content-vs-human-content-what-actually-ranks-in-2026': 'AI vs Human Content: What Actually Ranks in 2026',
+  'geo-vs-aeo-vs-ai-seo-what-does-your-business-actually-need-in-2026': 'GEO vs AEO vs AI SEO: What Your Business Needs in 2026',
+  'search-everywhere-optimization-the-only-strategy-that-matters-in-2026': 'Search Everywhere Optimization: The 2026 Strategy',
+  'top-ai-tools-for-business-in-2025-boost-growth-fast': 'Best AI Tools for Business Growth in 2025',
+};
+
+// Prefer the SEO title and description set in the AIOSEO plugin, falling back
+// to the post title and excerpt when a post has none.
+function getSeoTitle(post) {
+  if (SEO_TITLE_OVERRIDES[post.slug]) return SEO_TITLE_OVERRIDES[post.slug];
+  const seoTitle = decodeHtmlEntities(post.aioseo_head_json?.title || '')
+    .replace(/\s*[-|–]\s*$/, '')
+    .trim();
+  const title = seoTitle || decodeHtmlEntities(post.title.rendered.replace(/<[^>]+>/g, '').trim());
+  // Very short titles give searchers little context, so add the brand name
+  return title.length < 30 ? `${title} | BizBox Story` : title;
+}
+
+function getSeoDescription(post) {
+  return decodeHtmlEntities(post.aioseo_head_json?.description || '').trim();
 }
 
 export async function generateMetadata({ params }) {
@@ -43,21 +72,23 @@ export async function generateMetadata({ params }) {
 
   const featuredImage = getFeaturedImageUrl(post);
   
-  // Clean up HTML tags and decode entities
-  let cleanTitle = post.title.rendered.replace(/<[^>]+>/g, '').trim();
-  cleanTitle = decodeHtmlEntities(cleanTitle);
-  
-  // Generate a better description
-  let rawExcerpt = post.excerpt?.rendered || '';
-  let cleanDescription = rawExcerpt.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
-  cleanDescription = decodeHtmlEntities(cleanDescription);
-  // Remove WordPress's default [...] at the end
-  cleanDescription = cleanDescription.replace(/\[\s*\.\.\.\s*\]/g, '').replace(/\s*\.\.\.$/, '').trim();
+  const cleanTitle = getSeoTitle(post);
 
-  // If excerpt is too short, try taking from content
-  if (cleanDescription.length < 120 && post.content?.rendered) {
-    let contentDesc = post.content.rendered.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
-    cleanDescription = decodeHtmlEntities(contentDesc);
+  let cleanDescription = getSeoDescription(post);
+
+  if (!cleanDescription) {
+    // Generate a description from the excerpt
+    let rawExcerpt = post.excerpt?.rendered || '';
+    cleanDescription = rawExcerpt.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+    cleanDescription = decodeHtmlEntities(cleanDescription);
+    // Remove WordPress's default [...] at the end
+    cleanDescription = cleanDescription.replace(/\[\s*\.\.\.\s*\]/g, '').replace(/\s*\.\.\.$/, '').trim();
+
+    // If excerpt is too short, try taking from content
+    if (cleanDescription.length < 120 && post.content?.rendered) {
+      let contentDesc = post.content.rendered.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+      cleanDescription = decodeHtmlEntities(contentDesc);
+    }
   }
 
   // Truncate to recommended SEO length (around 160 chars)

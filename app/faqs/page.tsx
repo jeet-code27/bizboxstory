@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { motion, AnimatePresence } from "framer-motion";
+import { motion } from "framer-motion";
 import Link from "next/link";
 import { FiPlus, FiMinus, FiArrowRight, FiSearch, FiMessageCircle } from "react-icons/fi";
 
@@ -20,6 +20,35 @@ const faqData = [
       {
         q: "How do you measure the success of a campaign?",
         a: "We measure success using core KPIs like organic traffic growth, keyword rankings, cost per acquisition (CPA), lead quality, and ultimately, your return on investment (ROI). We provide transparent, regular reporting so you're always in the loop."
+      },
+      {
+        q: "Which industries do you work with?",
+        a: "We work with small and medium-sized businesses across many industries, with specialized experience in home-service contractors (HVAC, roofing, electrical, junk removal, and air duct cleaning), doctors and dental practices, cleaning companies, insurance agencies, and CBD and cannabis brands."
+      },
+      {
+        q: "How do I get started with BizBox Story?",
+        a: "Book a free strategy call. We review your website, search visibility, and current marketing, then recommend a plan built around your goals and budget. If it's a good fit, we agree on scope and start onboarding."
+      }
+    ]
+  },
+  {
+    category: "Pricing & Reporting",
+    items: [
+      {
+        q: "How much do your digital marketing services cost?",
+        a: "Pricing depends on the services you need, how competitive your market is, and how many locations or products you want to promote. After a free strategy call, we send a clear proposal that shows exactly what is included each month, with no hidden fees."
+      },
+      {
+        q: "Is ad spend included in your fees?",
+        a: "No. Advertising budgets for platforms like Google Ads and Meta are paid directly to those platforms. Our fee covers strategy, setup, management, and optimization, so you always see exactly how much of your budget goes to media."
+      },
+      {
+        q: "How often will I get reports?",
+        a: "You receive regular performance reports plus a monthly review that covers traffic, rankings, leads, ad spend, and what we're doing next. We focus on business numbers such as leads and cost per lead, not just vanity metrics."
+      },
+      {
+        q: "Do I keep ownership of my accounts and content?",
+        a: "Yes. Your website, content, Google Business Profile, and ad accounts belong to your business. We work inside accounts you own so your data and history stay with you."
       }
     ]
   },
@@ -71,6 +100,31 @@ const faqData = [
       {
         q: "Do you create the content for my website and blog?",
         a: "Yes! Our team of expert copywriters and content marketers creates SEO-optimized, engaging, and authoritative content tailored to your brand voice and target audience."
+      },
+      {
+        q: "Do you design and build websites?",
+        a: "Yes. We design fast, mobile-friendly websites and landing pages built to convert visitors into calls and enquiries, with on-page SEO and tracking set up from day one."
+      },
+      {
+        q: "Can you manage our Google Business Profile?",
+        a: "Yes. We optimize your Google Business Profile with accurate categories, services, photos, and posts, and help you build a steady flow of reviews so you show up more often in Google Maps and local results."
+      }
+    ]
+  },
+  {
+    category: "Home-Service Contractors",
+    items: [
+      {
+        q: "Do you work with home-service contractors?",
+        a: "Yes. We help HVAC companies, roofers, electricians, junk removal companies, and air duct cleaners get more booked jobs with local SEO, Google Ads, Local Services Ads, and landing pages built for calls."
+      },
+      {
+        q: "How do you track booked jobs, not just leads?",
+        a: "We use call tracking and form tracking to tie each lead to the ad or search that produced it, then match leads against the jobs your team books. That shows your true cost per booked job, so budget goes to what actually fills your schedule."
+      },
+      {
+        q: "Do you work with contractors in New England?",
+        a: "Yes. We work remotely with contractors across Greater Boston, Worcester County, Providence, and Southern New Hampshire, as well as in metro areas across the US."
       }
     ]
   }
@@ -207,16 +261,15 @@ export default function FaqsPage() {
               ) : (
                 <div className="space-y-10">
                   {filteredFaqData.map((category, catIndex) => {
-                    // If not searching, only show active category
-                    if (!searchQuery && category.category !== activeCategory) return null;
+                    // When not searching, show only the active category. The others stay
+                    // in the HTML (hidden) so search engines can read every answer.
+                    const isHidden = !searchQuery && category.category !== activeCategory;
 
                     return (
-                      <div key={catIndex} className="animate-fade-in">
-                        {searchQuery && (
-                          <h2 className="font-fraunces text-2xl font-bold text-brand-blue-deep mb-6">
-                            {category.category}
-                          </h2>
-                        )}
+                      <div key={catIndex} className={isHidden ? "hidden" : "animate-fade-in"}>
+                        <h2 className={searchQuery ? "font-fraunces text-2xl font-bold text-brand-blue-deep mb-6" : "sr-only"}>
+                          {category.category}
+                        </h2>
                         
                         <div className="space-y-4">
                           {category.items.map((faq, faqIndex) => {
@@ -242,21 +295,16 @@ export default function FaqsPage() {
                                   </span>
                                 </button>
 
-                                <AnimatePresence>
-                                  {isOpen && (
-                                    <motion.div
-                                      initial={{ height: 0, opacity: 0 }}
-                                      animate={{ height: "auto", opacity: 1 }}
-                                      exit={{ height: 0, opacity: 0 }}
-                                      transition={{ duration: 0.35, ease: "easeInOut" }}
-                                      className="overflow-hidden"
-                                    >
-                                      <div className="px-6 sm:px-8 pb-8 font-dm text-gray-600 text-base leading-relaxed border-t border-brand-border pt-6">
-                                        {faq.a}
-                                      </div>
-                                    </motion.div>
-                                  )}
-                                </AnimatePresence>
+                                {/* Answer always stays in the HTML; it collapses with CSS */}
+                                <div
+                                  className={`grid transition-all duration-300 ease-in-out ${isOpen ? "grid-rows-[1fr] opacity-100" : "grid-rows-[0fr] opacity-0"}`}
+                                >
+                                  <div className="overflow-hidden">
+                                    <div className="px-6 sm:px-8 pb-8 font-dm text-gray-600 text-base leading-relaxed border-t border-brand-border pt-6">
+                                      {faq.a}
+                                    </div>
+                                  </div>
+                                </div>
                               </div>
                             );
                           })}

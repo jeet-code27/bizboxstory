@@ -11,7 +11,9 @@ export async function generateMetadata({ searchParams }) {
     title: currentPage > 1
       ? `Digital Marketing Blog - Page ${currentPage} | BizBox Story`
       : "Digital Marketing Blog | SEO Tips, Ads & Growth Insights",
-    description: "Discover practical tips on SEO, content marketing, paid ads, and online growth to help your business attract more traffic and customers.",
+    description: currentPage > 1
+      ? `More SEO, paid ads, and content marketing guides from BizBox Story. Blog articles, page ${currentPage}.`
+      : "Discover practical tips on SEO, content marketing, paid ads, and online growth to help your business attract more traffic and customers.",
     keywords: ["digital marketing blog", "SEO tips", "content marketing insights", "paid ads", "online growth"],
     authors: [{ name: "Shay Mehta", url: "https://shaymehta.com" }],
     publisher: "BizBox Story",
