@@ -30,38 +30,32 @@ export type HomeServicePage = {
 export const homeServicesHub: HomeServicePage = {
   slug: "",
   navName: "Home Services Marketing",
-  cardSummary: "SEO, paid search, and conversion tracking for US home-service contractors.",
+  cardSummary: "SEO, paid search, and landing pages for US home-service contractors.",
   image: "/images/home-services/home-services-hub.jpg",
   imageAlt: "Home-service contractor van parked outside a New England colonial home",
   title: "Home Services Digital Marketing Agency | BizBox Story",
   description:
-    "Grow your contractor business with high-intent SEO, Google Local Services Ads, and call tracking. Digital marketing for New England and US home services.",
+    "Grow your contractor business with high-intent SEO, Google Local Services Ads, and landing pages. Digital marketing for New England and US home services.",
   keywords: ["home services digital marketing agency", "contractor marketing", "New England contractor marketing", "home service SEO"],
   h1: "Digital Marketing for US Home-Service Businesses",
   subhead: "Predictable Booked Jobs for Trade Contractors Across New England and the US",
   answer:
-    "BizBox Story is a digital marketing agency for US home-service contractors. We build search authority, manage high-intent local ads, and set up call and form tracking so every campaign is judged by one outcome: verified, booked service jobs.",
+    "BizBox Story is a digital marketing agency for US home-service contractors. We build search authority, manage high-intent local ads, and create landing pages that turn searches into calls, with a performance review every month.",
   intro: [
     "Whether your territory spans Greater Boston, Worcester County, Providence, Southern New Hampshire, or national metro markets, our marketing systems reach local homeowners at the moment they need repairs, replacements, and routine services.",
     "We work remotely as an embedded growth partner for your dispatch desk, with campaigns built around your trucks, crews, and service radius.",
   ],
-  pillarsHeading: "The 6-Pillar Contractor Acquisition System",
+  pillarsHeading: "The 4-Pillar Contractor Acquisition System",
   pillars: [
     { title: "Google Business Profile & Local 3-Pack", desc: "Local targeting across multi-town service areas, citation clean-up, and structured trade schema that makes your territory clear to Google." },
     { title: "Paid Search & Local Services Ads", desc: "Google Ads and Local Services Ads management, including Google Verified setup and strict negative keyword filtering to cut wasted spend." },
     { title: "High-Converting Landing Pages", desc: "Fast, mobile-first pages with tap-to-call, upfront trust proof, and simple estimate request flows." },
-    { title: "Call Tracking & Form Attribution", desc: "Dynamic number insertion with tools such as CallRail, so inbound calls trace back to the keyword and ad group that produced them." },
-    { title: "Dispatch & CRM Alignment", desc: "Lead data matched against platforms like ServiceTitan, Housecall Pro, or Jobber to calculate your true cost per booked job." },
-    { title: "Transparent ROI Reporting", desc: "Search Console tracking, verified lead logs, and a monthly performance review in plain language." },
+    { title: "Monthly Performance Review", desc: "A plain-language review every month covering rankings, traffic, ads, and what we plan to do next." },
   ],
   faqs: [
     {
       q: "What does a home-service digital marketing agency do?",
-      a: "A home-service marketing agency manages search engine optimization, Google Business Profile rankings, local pay-per-click advertising, and website conversion optimization for trade companies. Unlike generalist agencies, we plan around service territory radius, technician capacity, and cost per booked job rather than vanity metrics.",
-    },
-    {
-      q: "How do you measure booked jobs instead of just leads?",
-      a: "We pair call tracking and form tagging with your field-service workflow, for example ServiceTitan, Jobber, or Housecall Pro. By reconciling phone leads and form submissions against your closed estimates, we can report true cost per acquisition and return on ad spend.",
+      a: "A home-service marketing agency manages search engine optimization, Google Business Profile rankings, local pay-per-click advertising, and website conversion optimization for trade companies. Unlike generalist agencies, we plan around service territory radius, technician capacity, and the jobs you want more of rather than vanity metrics.",
     },
     {
       q: "How does BizBox Story serve New England contractors?",
@@ -166,7 +160,7 @@ export const homeServiceVerticals: HomeServicePage[] = [
       heading: "Local Services Ads for Roofers",
       paragraphs: [
         "Local Services Ads appear above regular Google ads and show the Google Verified badge once you pass Google's checks. Roofers pay per lead, not per click, and Google may credit back leads it finds invalid.",
-        "We run Local Services Ads alongside search ads for repair and storm calls, then track which leads become inspections and signed jobs.",
+        "We run Local Services Ads alongside search ads for repair and storm calls, so you can reach homeowners at the top of the page in more than one place.",
       ],
     },
     faqs: [
@@ -216,8 +210,8 @@ export const homeServiceVerticals: HomeServicePage[] = [
         a: "Focus marketing on pre-season tune-up specials, indoor air quality upgrades, and manufacturer or utility rebate incentives such as New England heat pump programs. Retargeting past repair customers for preventative service agreements also helps stabilize cash flow.",
       },
       {
-        q: "How do HVAC Google Ads work with dispatch call tracking?",
-        a: "We assign dynamic tracking numbers to your search ads, so a call from an ad for \"furnace repair emergency\" is matched to that keyword. If calls are recorded, callers should be told first, because states such as Massachusetts and New Hampshire have strict consent rules. Booked-job data can then inform Google's Smart Bidding toward the keywords that convert.",
+        q: "How can HVAC companies tell which Google Ads bring in calls?",
+        a: "Use a call tracking tool that gives your ads their own phone numbers, so a call from an ad for \"furnace repair emergency\" can be matched to that keyword. Then have your office note which calls became booked jobs. If you record calls, tell callers first, because states such as Massachusetts and New Hampshire have strict consent rules.",
       },
     ],
     ctaHeading: "Book Your HVAC Growth Assessment",

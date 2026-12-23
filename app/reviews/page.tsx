@@ -173,7 +173,7 @@ export default function ReviewsPage() {
             </div>
 
             <div>
-              <p className="font-fraunces font-bold text-2xl text-brand-gold mt-4 md:mt-0">50+</p>
+              <p className="font-fraunces font-bold text-2xl text-brand-gold mt-4 md:mt-0">100+</p>
               <p className="font-dm text-xs text-gray-400">SMEs &amp; Brands Scaled</p>
             </div>
 
@@ -304,7 +304,7 @@ export default function ReviewsPage() {
             Ready to Write Your Own <span className="text-brand-gold italic">Success Story</span>?
           </h2>
           <p className="font-dm text-gray-300 text-base sm:text-lg max-w-2xl mx-auto mb-8 relative z-10">
-            Join 50+ business owners scaling their leads, revenue, and Google rankings with BizBox Story.
+            Join 100+ business owners scaling their leads, revenue, and Google rankings with BizBox Story.
           </p>
           <Link
             href="/contact"

@@ -14,17 +14,16 @@ const SITE_URL = "https://bizboxstory.com";
 const serviceAreas = ["Greater Boston", "Worcester County", "Eastern Massachusetts", "Providence, RI", "Southern New Hampshire"];
 
 const guides = [
-  { name: "How we track cost per booked job", href: "/cost-per-booked-job" },
+  { name: "How to track cost per booked job", href: "/cost-per-booked-job" },
   { name: "Getting into the Google Maps 3-pack", href: "/google-maps-ranking-contractors" },
   { name: "Agency vs in-house vs Angi", href: "/agency-vs-in-house-vs-angi" },
   { name: "Red flags when hiring an agency", href: "/hire-right-seo-agency" },
 ];
 
-const measurementSteps = [
-  { title: "Search", desc: "A homeowner in your territory searches for the job you want more of." },
-  { title: "Track", desc: "Calls and forms are tied back to the keyword and ad group behind them." },
-  { title: "Book", desc: "Leads are reconciled against the estimates and jobs your team closes." },
-  { title: "Optimize", desc: "Budget moves toward whatever delivers the lowest cost per booked job." },
+const commitments = [
+  { title: "You Own Your Accounts", desc: "Your website, Google Business Profile, and ad accounts stay in your business's name." },
+  { title: "No Hidden Fees", desc: "Your proposal lists what's included each month, with ad spend kept separate." },
+  { title: "Monthly Review", desc: "We go through results with you every month and agree on what comes next." },
 ];
 
 function buildSchema(page: HomeServicePage) {
@@ -218,19 +217,18 @@ export default function HomeServicesPage({ page }: { page: HomeServicePage }) {
           </div>
         </section>
 
-        {/* ── MEASUREMENT ───────────────────────────────────────────── */}
+        {/* ── COMMITMENTS ───────────────────────────────────────────── */}
         <section className="bg-brand-blue-deep py-16 sm:py-24">
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-            <SectionHeading eyebrow="What We Measure" title="Built Around Cost Per Booked Job" light />
-            <ol className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
-              {measurementSteps.map((step, i) => (
+            <SectionHeading eyebrow="Working With Us" title="What You Can Count On" light />
+            <ul className="grid grid-cols-1 gap-5 md:grid-cols-3">
+              {commitments.map((step) => (
                 <li key={step.title} className="rounded-2xl border border-white/10 bg-brand-blue-mid/60 p-6">
-                  <span className="font-dm text-sm font-bold tracking-widest text-brand-gold">STEP {i + 1}</span>
-                  <h3 className="mt-2 font-fraunces text-2xl font-bold text-white">{step.title}</h3>
+                  <h3 className="font-fraunces text-2xl font-bold text-white">{step.title}</h3>
                   <p className="mt-2 font-dm text-[15px] leading-relaxed text-white/75">{step.desc}</p>
                 </li>
               ))}
-            </ol>
+            </ul>
           </div>
         </section>
 

@@ -67,7 +67,7 @@ export default function MarketingStrategyPage() {
             className="space-y-8"
           >
             <div className="inline-flex items-center gap-2 font-dm text-brand-gold text-sm uppercase tracking-widest font-semibold bg-brand-gold/10 px-4 py-2 rounded-full">
-              <FiAward className="w-4 h-4" /> Trusted by 50+ Businesses Across US & India
+              <FiAward className="w-4 h-4" /> Trusted by 100+ Businesses Across US & India
             </div>
             
             <h1 className="font-fraunces text-4xl md:text-5xl lg:text-6xl font-bold text-brand-blue-deep leading-tight">

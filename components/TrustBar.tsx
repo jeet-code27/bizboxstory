@@ -1,7 +1,7 @@
 import { FiCheck } from "react-icons/fi";
 
 const items = [
-  "50+ SMEs Scaled Globally",
+  "100+ SMEs Scaled Globally",
   "AI-Powered SEO & Content",
   "US & India Offices",
   "Transparent Monthly Reporting",

@@ -403,7 +403,7 @@ export default function USAdsPage() {
                   </div>
 
                   <div>
-                    <p className="font-fraunces font-bold text-xl sm:text-2xl text-brand-gold">50+</p>
+                    <p className="font-fraunces font-bold text-xl sm:text-2xl text-brand-gold">100+</p>
                     <p className="font-dm text-xs text-gray-400">SMEs Scaled</p>
                   </div>
 
@@ -689,7 +689,7 @@ export default function USAdsPage() {
             {/* Metrics Showcase Cards */}
             <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 mb-16">
               <div className="bg-white p-6 rounded-2xl border border-brand-border text-center shadow-sm">
-                <p className="font-fraunces font-bold text-3xl sm:text-4xl text-brand-gold mb-1">50+</p>
+                <p className="font-fraunces font-bold text-3xl sm:text-4xl text-brand-gold mb-1">100+</p>
                 <p className="font-dm text-xs sm:text-sm font-semibold uppercase tracking-wider text-gray-600">SMEs Scaled Globally</p>
               </div>
 

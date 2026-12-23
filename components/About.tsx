@@ -115,7 +115,7 @@ export default function About() {
                 {/* Metric 1 */}
                 <div className="flex flex-col">
                   <FiTrendingUp className="text-brand-gold text-2xl mb-3 opacity-90" />
-                  <div className="font-fraunces font-bold text-5xl text-brand-blue-deep tracking-wide leading-none">50+</div>
+                  <div className="font-fraunces font-bold text-5xl text-brand-blue-deep tracking-wide leading-none">100+</div>
                   <div className="font-dm text-xs sm:text-sm text-gray-500 mt-2 uppercase tracking-widest font-semibold">
                     SMEs Scaled
                   </div>

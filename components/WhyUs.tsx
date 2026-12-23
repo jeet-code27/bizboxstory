@@ -5,7 +5,7 @@ import { useRef } from "react";
 import { FiUserCheck, FiCpu, FiGlobe } from "react-icons/fi";
 
 const stats = [
-  { value: "50+", label: "SMEs Scaled Globally" },
+  { value: "100+", label: "SMEs Scaled Globally" },
   { value: "6", label: "Countries Served" },
   { value: "2x", label: "Avg. Traffic Growth in 90 Days" },
   { value: "100%", label: "Transparent Reporting" },
@@ -67,7 +67,7 @@ export default function WhyUs() {
             Why Choose Us
           </span>
           <h2 className="font-fraunces text-4xl lg:text-5xl font-bold text-brand-ink mt-4 leading-tight">
-            Why 50+ Businesses Chose BizBox Story <br className="hidden lg:block" />
+            Why 100+ Businesses Chose BizBox Story <br className="hidden lg:block" />
             <span className="text-brand-gold">Over Bigger Agencies</span>
           </h2>
         </motion.div>

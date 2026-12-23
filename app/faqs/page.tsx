@@ -119,10 +119,6 @@ const faqData = [
         a: "Yes. We help HVAC companies, roofers, electricians, junk removal companies, and air duct cleaners get more booked jobs with local SEO, Google Ads, Local Services Ads, and landing pages built for calls."
       },
       {
-        q: "How do you track booked jobs, not just leads?",
-        a: "We use call tracking and form tracking to tie each lead to the ad or search that produced it, then match leads against the jobs your team books. That shows your true cost per booked job, so budget goes to what actually fills your schedule."
-      },
-      {
         q: "Do you work with contractors in New England?",
         a: "Yes. We work remotely with contractors across Greater Boston, Worcester County, Providence, and Southern New Hampshire, as well as in metro areas across the US."
       }

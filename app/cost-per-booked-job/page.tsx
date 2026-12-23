@@ -91,7 +91,7 @@ export default function Page() {
         <li>Landing pages with no clear phone number</li>
       </ul>
       <p>
-        Fixing one leak often lowers cost per booked job more than buying extra leads. See how we build this into{" "}
+        Fixing one leak often lowers cost per booked job more than buying extra leads. If you need more of the right leads too, see our{" "}
         <Link href="/industries/home-services-marketing">home services marketing</Link>.
       </p>
     </GuidePage>

@@ -92,7 +92,7 @@ export default function Hero() {
             <motion.div variants={textItemVariants} className="inline-block mb-6 mt-4 lg:mt-0">
               <div className="flex items-center border border-brand-gold/30 bg-brand-gold/5 rounded-full px-4 py-1.5 backdrop-blur-sm">
                 <span className="text-xs sm:text-sm font-dm font-medium text-brand-gold tracking-wider uppercase">
-                  Trusted by 50+ Businesses Across US &amp; India
+                  Trusted by 100+ Businesses Across US &amp; India
                 </span>
               </div>
             </motion.div>
@@ -143,7 +143,7 @@ export default function Hero() {
               className="grid grid-cols-3 gap-4 border-t border-brand-gold/20 pt-6 mt-8 max-w-md"
             >
               <div>
-                <div className="font-fraunces text-3xl sm:text-4xl text-brand-gold tracking-wide">50+</div>
+                <div className="font-fraunces text-3xl sm:text-4xl text-brand-gold tracking-wide">100+</div>
                 <div className="font-dm text-xs text-gray-400 mt-1">Clients</div>
               </div>
               <div>
