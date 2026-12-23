@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useRef } from "react";
-import { motion, useInView, AnimatePresence, type Variants } from "framer-motion";
+import { motion, useInView, type Variants } from "framer-motion";
 import Link from "next/link";
 import Image from "next/image";
 import {
@@ -1080,15 +1080,13 @@ export default function CbdSeoPage() {
                   </span>
                 </button>
 
-                <AnimatePresence>
-                  {openFaq === i && (
-                    <motion.div
+                {/* Answer stays in the HTML so search engines and AI tools can read it */}
+                <motion.div
                       id={`faq-content-${i}`}
                       role="region"
                       aria-labelledby={`faq-btn-${i}`}
-                      initial={{ height: 0, opacity: 0 }}
-                      animate={{ height: "auto", opacity: 1 }}
-                      exit={{ height: 0, opacity: 0 }}
+                      initial={false}
+                      animate={{ height: openFaq === i ? "auto" : 0, opacity: openFaq === i ? 1 : 0 }}
                       transition={{ duration: 0.35, ease: "easeInOut" }}
                       className="overflow-hidden"
                     >
@@ -1096,8 +1094,6 @@ export default function CbdSeoPage() {
                         {faq.a}
                       </div>
                     </motion.div>
-                  )}
-                </AnimatePresence>
               </motion.div>
             ))}
           </motion.div>

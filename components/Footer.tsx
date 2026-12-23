@@ -6,7 +6,8 @@ import { FaFacebookF, FaInstagram, FaXTwitter, FaLinkedinIn } from "react-icons/
 import { FiMail, FiPhone } from "react-icons/fi";
 
 const servicesLinks = [
-  { name: "AI SEO Services", href: "/services/seo-services" },
+  { name: "SEO Services", href: "/services/seo-services" },
+  { name: "AI SEO Services", href: "/services/ai-search-optimization" },
   { name: "Content Marketing", href: "/services/content-marketing" },
   { name: "Social Media Management", href: "/services/social-media-management" },
   { name: "Google & Facebook Ads", href: "/services/google-facebook-ads" },

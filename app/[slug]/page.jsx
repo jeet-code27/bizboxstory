@@ -50,6 +50,7 @@ function getSeoTitle(post) {
   if (SEO_TITLE_OVERRIDES[post.slug]) return SEO_TITLE_OVERRIDES[post.slug];
   const seoTitle = decodeHtmlEntities(post.aioseo_head_json?.title || '')
     .replace(/\s*[-|–]\s*$/, '')
+    .replace(/\bbizboxstory\b(?!\.)/gi, 'BizBox Story')
     .trim();
   const title = seoTitle || decodeHtmlEntities(post.title.rendered.replace(/<[^>]+>/g, '').trim());
   // Very short titles give searchers little context, so add the brand name
@@ -144,8 +145,31 @@ export default async function SingleBlogPage({ params }) {
     day: 'numeric'
   });
 
+  const url = `https://bizboxstory.com/${slug}`;
+  const articleSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'BlogPosting',
+    headline: decodeHtmlEntities(post.title.rendered.replace(/<[^>]+>/g, '').trim()),
+    description: getSeoDescription(post) || undefined,
+    image: featuredImage ? [featuredImage] : undefined,
+    datePublished: `${post.date_gmt}Z`,
+    dateModified: `${post.modified_gmt}Z`,
+    author: { '@type': 'Person', name: 'Shailesh (Shay) Mehta', url: 'https://bizboxstory.com/shay-mehta' },
+    publisher: {
+      '@type': 'Organization',
+      '@id': 'https://bizboxstory.com/#organization',
+      name: 'BizBox Story',
+      logo: { '@type': 'ImageObject', url: 'https://bizboxstory.com/images/logo.png' },
+    },
+    mainEntityOfPage: url,
+  };
+
   return (
     <article className="min-h-screen bg-brand-surface pt-32 pb-20">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema).replace(/</g, '\\u003c') }}
+      />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         <Link href="/blogs" className="inline-flex items-center text-brand-gold font-dm font-bold hover:text-brand-gold-light transition-colors mb-8">

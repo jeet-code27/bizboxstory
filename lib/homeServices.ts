@@ -18,6 +18,7 @@ export type HomeServicePage = {
   intro: string[];
   pillarsHeading: string;
   pillars: HomeServicePillar[];
+  extraSection?: { heading: string; paragraphs: string[] };
   faqs: HomeServiceFaq[];
   ctaHeading: string;
   ctaText: string;
@@ -65,6 +66,22 @@ export const homeServicesHub: HomeServicePage = {
     {
       q: "How does BizBox Story serve New England contractors?",
       a: "We work as a remote digital marketing partner for independent contractors, multi-truck operations, and franchise owners across Massachusetts, Rhode Island, New Hampshire, and the wider US. Campaigns, content, and ad funnels are tailored to your local market and seasonal weather patterns.",
+    },
+    {
+      q: "Are Google Local Services Ads worth it for contractors?",
+      a: "Local Services Ads suit trades that get urgent, high-value calls, such as HVAC, roofing, and electrical. You pay per lead rather than per click, and the Google Verified badge shows customers you passed Google's checks. They work best alongside search ads and a strong Google Business Profile, not instead of them.",
+    },
+    {
+      q: "How long until marketing produces booked jobs?",
+      a: "Google Ads and Local Services Ads can bring calls within days of launch. SEO and Google Maps rankings usually take 3 to 6 months to build. Most contractors run ads for immediate jobs while SEO grows a lower-cost source of work.",
+    },
+    {
+      q: "If I leave BizBox Story, do I keep my accounts?",
+      a: "Yes. Your website, content, Google Business Profile, and ad accounts stay with your business. We work inside accounts you own, so you keep all data and history if you ever move on.",
+    },
+    {
+      q: "Which areas do you serve?",
+      a: "BizBox Story works with contractors across Greater Boston, Worcester County, Eastern Massachusetts, Providence, and Southern New Hampshire, plus other US metros. Work is delivered remotely, with a US office in Holden, Massachusetts.",
     },
   ],
   ctaHeading: "Book Your Home-Service Growth Assessment",
@@ -145,6 +162,13 @@ export const homeServiceVerticals: HomeServicePage[] = [
       { title: "Neighborhood Trust Signals", desc: "Local project galleries, the manufacturer credentials you hold (such as GAF, Owens Corning, or CertainTeed), and neighborhood-level case studies." },
       { title: "Lead Quality Filtering", desc: "Online assessment forms that ask for roof age, suspected issue, and property type to screen out low-intent inquiries." },
     ],
+    extraSection: {
+      heading: "Local Services Ads for Roofers",
+      paragraphs: [
+        "Local Services Ads appear above regular Google ads and show the Google Verified badge once you pass Google's checks. Roofers pay per lead, not per click, and Google may credit back leads it finds invalid.",
+        "We run Local Services Ads alongside search ads for repair and storm calls, then track which leads become inspections and signed jobs.",
+      ],
+    },
     faqs: [
       {
         q: "Is SEO or Google Ads better for roofing contractors?",

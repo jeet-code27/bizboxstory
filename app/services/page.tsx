@@ -93,6 +93,20 @@ const services = [
     badge: "High ROI",
   },
   {
+    id: "ai-search-optimization",
+    icon: <MdSearch className="w-8 h-8" />,
+    title: "AI Search Optimization",
+    tagline: "Get your business cited when customers ask ChatGPT, Gemini, or Google AI.",
+    points: [
+      "AI visibility audit",
+      "Answer-first content",
+      "Structured data & fact consistency",
+    ],
+    image: "/images/blog/ai-seo.webp",
+    accent: "#ffb605",
+    badge: "New",
+  },
+  {
     id: "google-my-business",
     icon: <MdLocationOn className="w-8 h-8" />,
     title: "Google My Business Optimization",

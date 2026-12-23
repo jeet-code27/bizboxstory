@@ -6,7 +6,7 @@ import { FiUserCheck, FiCpu, FiGlobe } from "react-icons/fi";
 
 const stats = [
   { value: "50+", label: "SMEs Scaled Globally" },
-  { value: "3", label: "Countries Served" },
+  { value: "6", label: "Countries Served" },
   { value: "2x", label: "Avg. Traffic Growth in 90 Days" },
   { value: "100%", label: "Transparent Reporting" },
 ];

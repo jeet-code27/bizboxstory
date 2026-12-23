@@ -30,7 +30,8 @@ function AnimatedCounter({
   suffix?: string;
   duration?: number;
 }) {
-  const [count, setCount] = useState(0);
+  // Start at the real number so it is in the HTML before the animation runs
+  const [count, setCount] = useState(end);
   const ref = useRef<HTMLSpanElement>(null);
   const inView = useInView(ref, { once: true });
 
@@ -145,28 +146,28 @@ const testimonials = [
     name: "Ms. Shuchi Singh",
     role: "Founder, Saabanvali",
     quote:
-      "I have used Biz Box Story's services in setting up the website for my beauty brand, Saabanvali. The team has been meticulous with timelines, and the quality of work has been more than satisfactory. Very happy with the services.",
+      "I have used BizBox Story's services in setting up the website for my beauty brand, Saabanvali. The team has been meticulous with timelines, and the quality of work has been more than satisfactory. Very happy with the services.",
     initials: "SS",
   },
   {
     name: "Our Hive Cafe",
     role: "Café Brand",
     quote:
-      "Our Hive Cafe's social media is taken care by Biz Box Story. They set up our Instagram, Facebook and got us group bookings and increased sales. Their work on Google Business Profile got us a lot of visibility and orders.",
+      "Our Hive Cafe's social media is taken care by BizBox Story. They set up our Instagram, Facebook and got us group bookings and increased sales. Their work on Google Business Profile got us a lot of visibility and orders.",
     initials: "OH",
   },
   {
     name: "English Institute",
     role: "Education Institution",
     quote:
-      "Our complete digital media is taken care of by Biz Box Story. They do Instagram, Facebook and GMB for us. They made our website and help us with offline marketing too. Very helpful, Thank you.",
+      "Our complete digital media is taken care of by BizBox Story. They do Instagram, Facebook and GMB for us. They made our website and help us with offline marketing too. Very helpful, Thank you.",
     initials: "EI",
   },
   {
     name: "Ms. Jessica",
     role: "Nirvana DC",
     quote:
-      "Bizbox Story transformed our online presence! Their innovative strategies and dedicated team took our brand to new heights. We've seen remarkable growth and engagement since partnering with them. Highly recommend!",
+      "BizBox Story transformed our online presence! Their innovative strategies and dedicated team took our brand to new heights. We've seen remarkable growth and engagement since partnering with them. Highly recommend!",
     initials: "JN",
   },
 ];
@@ -552,7 +553,7 @@ export default function AboutPage() {
               {/* Full-bleed image */}
               <Image
                 src="/images/shay.webp"
-                alt="Shailesh Mehta — Founder of BizBox Story"
+                alt="Shailesh (Shay) Mehta — Founder of BizBox Story"
                 fill
                 className="object-cover object-top"
                 sizes="(max-width: 1024px) 100vw, 50vw"
@@ -590,7 +591,7 @@ export default function AboutPage() {
 
               {/* Name */}
               <h2 className="font-fraunces text-4xl sm:text-5xl font-bold text-brand-blue-deep leading-tight">
-                Shailesh
+                Shailesh (Shay)
                 <span className="block text-brand-gold italic">Mehta</span>
               </h2>
 
@@ -603,7 +604,7 @@ export default function AboutPage() {
               {/* Bio paragraphs */}
               <div className="space-y-4 font-dm text-gray-600 text-base leading-relaxed">
                 <p>
-                  I&apos;m Shailesh Mehta, the founder of BizBox Story, and I&apos;m passionate
+                  I&apos;m Shailesh (Shay) Mehta, the founder of BizBox Story, and I&apos;m passionate
                   about helping businesses thrive in the digital age. With over{" "}
                   <strong className="text-brand-ink">25+ years of experience</strong> in
                   digital marketing, I&apos;ve honed my skills in crafting strategies that
@@ -688,11 +689,7 @@ export default function AboutPage() {
                     {stat.icon}
                   </div>
                   <div className="font-fraunces text-5xl sm:text-6xl font-bold text-brand-blue-deep">
-                    {statsInView ? (
-                      <AnimatedCounter end={stat.end} suffix={stat.suffix} />
-                    ) : (
-                      `0${stat.suffix}`
-                    )}
+                    <AnimatedCounter end={stat.end} suffix={stat.suffix} />
                   </div>
                   <div className="font-dm text-sm text-gray-500 mt-3 uppercase tracking-widest font-semibold">
                     {stat.label}

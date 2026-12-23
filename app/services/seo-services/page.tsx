@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useRef } from "react";
-import { motion, useInView, AnimatePresence, type Variants } from "framer-motion";
+import { motion, useInView, type Variants } from "framer-motion";
 import Link from "next/link";
 import Image from "next/image";
 import {
@@ -116,6 +116,15 @@ const servicesIncluded = [
     title: "6. OFF PAGE SEO",
     desc: "Off-page SEO encompasses all the activities outside your website that influence its search engine rankings. At BizBox Story, our off-page SEO services include strategic link building, social media marketing, and online reputation management. We work to enhance your website’s authority and popularity by fostering quality backlinks and engaging with audiences.",
   },
+];
+
+/* ── How we work ─────────────────────────────────────────────────*/
+const workSteps = [
+  { title: "Diagnose", desc: "Audit your site, rankings, competitors, and tracking." },
+  { title: "Architect", desc: "Build a keyword and content plan tied to your revenue pages." },
+  { title: "Activate", desc: "Fix technical issues, optimize pages, and publish content." },
+  { title: "Optimize", desc: "Review rankings, traffic, and leads, then adjust the plan." },
+  { title: "Compound", desc: "Build links, reviews, and new content so results keep growing." },
 ];
 
 /* ── FAQ data generated as SEO Professional ──────────────────────── */
@@ -427,6 +436,32 @@ export default function SEOServicesPage() {
         </div>
       </section>
 
+      {/* ── HOW WE WORK ─────────────────────────────────────────*/}
+      <section className="py-24 bg-brand-surface">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <SectionHeading
+            eyebrow="How We Work"
+            title={<>Our Five-Step <span className="text-brand-gold italic">Growth Engine</span></>}
+          />
+          <ol className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-5">
+            {workSteps.map((step, i) => (
+              <li key={step.title} className="bg-brand-muted border border-brand-border rounded-2xl p-6">
+                <span className="font-dm text-sm font-bold tracking-widest text-brand-blue-mid">STEP {i + 1}</span>
+                <h3 className="font-fraunces text-2xl font-bold text-brand-blue-deep mt-2">{step.title}</h3>
+                <p className="font-dm text-[15px] text-gray-600 leading-relaxed mt-2">{step.desc}</p>
+              </li>
+            ))}
+          </ol>
+          <p className="mt-10 text-center font-dm text-gray-600 text-base sm:text-lg">
+            Want to appear in ChatGPT and Google AI Overviews too? See{" "}
+            <Link href="/services/ai-search-optimization" className="font-semibold text-brand-blue-mid underline decoration-brand-gold decoration-2 underline-offset-4">
+              AI search optimization (GEO)
+            </Link>
+            .
+          </p>
+        </div>
+      </section>
+
       {/* ── FAQ SECTION ─────────────────────────────────────────*/}
       <section
         ref={faqRef}
@@ -473,20 +508,17 @@ export default function SEOServicesPage() {
                       {isOpen ? <FiMinus /> : <FiPlus />}
                     </span>
                   </button>
-                  <AnimatePresence>
-                    {isOpen && (
-                      <motion.div
-                        initial={{ height: 0, opacity: 0 }}
-                        animate={{ height: "auto", opacity: 1 }}
-                        exit={{ height: 0, opacity: 0 }}
-                        transition={{ duration: 0.3, ease: "easeInOut" }}
-                      >
+                  {/* Answer stays in the HTML so search engines and AI tools can read it */}
+                  <motion.div
+                    initial={false}
+                    animate={{ height: isOpen ? "auto" : 0, opacity: isOpen ? 1 : 0 }}
+                    transition={{ duration: 0.3, ease: "easeInOut" }}
+                    className="overflow-hidden"
+                  >
                         <div className="px-6 pb-6 sm:px-8 sm:pb-8 font-dm text-gray-600 leading-relaxed text-base">
                           {faq.a}
                         </div>
                       </motion.div>
-                    )}
-                  </AnimatePresence>
                 </motion.div>
               );
             })}

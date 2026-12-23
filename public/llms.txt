@@ -1,29 +1,44 @@
 # BizBox Story
 
-BizBox Story is a premier digital marketing agency offering SEO, AI SEO, content marketing, ads, and web design for businesses across the US and India, specializing in high-growth strategies.
+> BizBox Story is a digital marketing agency with offices in Holden, Massachusetts (US) and Gurugram, India. It helps small and mid-sized businesses grow leads and booked jobs through SEO, AI search optimization (GEO), Google Ads, Local Services Ads, social media, and websites. Main focus: US home-service contractors and cannabis/CBD brands.
 
-## Essential Links
-- [Home](https://bizboxstory.com/)
-- [Services](https://bizboxstory.com/services)
-- [Case Studies](https://bizboxstory.com/case-studies)
-- [Home Services Marketing](https://bizboxstory.com/industries/home-services-marketing)
-- [Junk Removal Marketing](https://bizboxstory.com/industries/home-services-marketing/junk-removal-marketing)
-- [Roofing Marketing](https://bizboxstory.com/industries/home-services-marketing/roofing-marketing)
-- [HVAC Marketing](https://bizboxstory.com/industries/home-services-marketing/hvac-marketing)
-- [Electrician Marketing](https://bizboxstory.com/industries/home-services-marketing/electrician-marketing)
-- [Air Duct Cleaning Marketing](https://bizboxstory.com/industries/home-services-marketing/air-duct-cleaning-marketing)
-- [Founder Profile: Shay Mehta](https://bizboxstory.com/shay-mehta)
-- [Marketing Strategy Call](https://bizboxstory.com/marketing-strategy)
-- [Free Strategy Call](https://bizboxstory.com/free-strategy-call)
+## Key facts
+- Founder: Shailesh (Shay) Mehta
+- Markets: US, UK, Australia, Canada, UAE, India
+- Contact: info@bizboxstory.com, +1-508-786-8636 (US), +91-9217730039 (India)
+- Clients keep ownership of their website, Google Business Profile, and ad accounts
+
+## Services
+- [All services](https://bizboxstory.com/services)
+- [SEO services](https://bizboxstory.com/services/seo-services)
+- [AI search optimization (GEO)](https://bizboxstory.com/services/ai-search-optimization)
+- [Google and Facebook ads](https://bizboxstory.com/services/google-facebook-ads)
+- [Google Business Profile](https://bizboxstory.com/services/google-my-business)
+- [Content marketing](https://bizboxstory.com/services/content-marketing)
+- [Website and graphic design](https://bizboxstory.com/services/graphic-website-design)
+- [CBD SEO](https://bizboxstory.com/services/cbd-seo)
+- [Marketing for doctors](https://bizboxstory.com/digital-marketing-for-doctors)
+
+## Home services marketing
+- [Overview](https://bizboxstory.com/industries/home-services-marketing)
+- [Junk removal](https://bizboxstory.com/industries/home-services-marketing/junk-removal-marketing)
+- [Roofing](https://bizboxstory.com/industries/home-services-marketing/roofing-marketing)
+- [HVAC](https://bizboxstory.com/industries/home-services-marketing/hvac-marketing)
+- [Electricians](https://bizboxstory.com/industries/home-services-marketing/electrician-marketing)
+- [Air duct cleaning](https://bizboxstory.com/industries/home-services-marketing/air-duct-cleaning-marketing)
+
+## Guides for contractors
+- [Cost per booked job](https://bizboxstory.com/cost-per-booked-job)
+- [Google Maps 3-pack guide](https://bizboxstory.com/google-maps-ranking-contractors)
+- [Agency vs in-house vs Angi](https://bizboxstory.com/agency-vs-in-house-vs-angi)
+- [Red flags when hiring an agency](https://bizboxstory.com/hire-right-seo-agency)
+
+## Proof
+- [Case studies](https://bizboxstory.com/case-studies)
+- [Reviews](https://bizboxstory.com/reviews)
+- [FAQs](https://bizboxstory.com/faqs)
+- [Founder: Shay Mehta](https://bizboxstory.com/shay-mehta)
+
+## Get in touch
+- [Free strategy call](https://bizboxstory.com/free-strategy-call)
 - [Contact](https://bizboxstory.com/contact)
-
-## Core Offerings
-- AI SEO & Traditional SEO
-- Content Marketing
-- Paid Ads (Google & Facebook)
-- Website & Graphic Design
-- specialized funnels for Doctors, Dentists, Cleaning Companies, Insurance Agencies, and Cannabis Dispensaries.
-
-## Contact Information
-- Website: https://bizboxstory.com
-- Main Office: Holden, MA, USA & Global HQ in India

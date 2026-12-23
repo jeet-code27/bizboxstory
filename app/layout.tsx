@@ -47,7 +47,34 @@ const organizationSchema = {
   "@type": "Organization",
   "name": "BizBox Story",
   "url": "https://bizboxstory.com",
+  "@id": "https://bizboxstory.com/#organization",
   "logo": "https://bizboxstory.com/images/logo.png",
+  "email": "info@bizboxstory.com",
+  "telephone": "+1-508-786-8636",
+  "founder": {
+    "@type": "Person",
+    "name": "Shailesh (Shay) Mehta",
+    "url": "https://bizboxstory.com/shay-mehta"
+  },
+  "address": [
+    {
+      "@type": "PostalAddress",
+      "streetAddress": "1285 Main St",
+      "addressLocality": "Holden",
+      "addressRegion": "MA",
+      "postalCode": "01520",
+      "addressCountry": "US"
+    },
+    {
+      "@type": "PostalAddress",
+      "streetAddress": "122, Woodstock Ave, Nirvana Country, Sector 50",
+      "addressLocality": "Gurugram",
+      "addressRegion": "Haryana",
+      "postalCode": "122018",
+      "addressCountry": "IN"
+    }
+  ],
+  "areaServed": ["US", "GB", "AU", "CA", "AE", "IN"],
   "description": "Revenue-driven digital marketing agency helping SMEs scale with AI SEO, Content Marketing, Google Ads & Social Media.",
   "sameAs": [
     "https://www.facebook.com/bizboxstory",

@@ -147,7 +147,7 @@ export default function Hero() {
                 <div className="font-dm text-xs text-gray-400 mt-1">Clients</div>
               </div>
               <div>
-                <div className="font-fraunces text-3xl sm:text-4xl text-brand-gold tracking-wide">3</div>
+                <div className="font-fraunces text-3xl sm:text-4xl text-brand-gold tracking-wide">6</div>
                 <div className="font-dm text-xs text-gray-400 mt-1">Countries</div>
               </div>
               <div>

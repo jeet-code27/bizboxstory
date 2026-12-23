@@ -13,6 +13,13 @@ const SITE_URL = "https://bizboxstory.com";
 
 const serviceAreas = ["Greater Boston", "Worcester County", "Eastern Massachusetts", "Providence, RI", "Southern New Hampshire"];
 
+const guides = [
+  { name: "How we track cost per booked job", href: "/cost-per-booked-job" },
+  { name: "Getting into the Google Maps 3-pack", href: "/google-maps-ranking-contractors" },
+  { name: "Agency vs in-house vs Angi", href: "/agency-vs-in-house-vs-angi" },
+  { name: "Red flags when hiring an agency", href: "/hire-right-seo-agency" },
+];
+
 const measurementSteps = [
   { title: "Search", desc: "A homeowner in your territory searches for the job you want more of." },
   { title: "Track", desc: "Calls and forms are tied back to the keyword and ad group behind them." },
@@ -227,6 +234,48 @@ export default function HomeServicesPage({ page }: { page: HomeServicePage }) {
           </div>
         </section>
 
+        {/* ── EXTRA SECTION ─────────────────────────────────────────── */}
+        {page.extraSection && (
+          <section className="bg-brand-muted py-16 sm:py-20">
+            <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+              <h2 className="font-fraunces text-3xl font-bold text-brand-blue-deep sm:text-4xl">{page.extraSection.heading}</h2>
+              <div className="mt-5 space-y-4 font-dm text-base leading-relaxed text-gray-600 sm:text-lg">
+                {page.extraSection.paragraphs.map((p) => (
+                  <p key={p}>{p}</p>
+                ))}
+              </div>
+            </div>
+          </section>
+        )}
+
+        {/* ── CASE STUDY ────────────────────────────────────────────── */}
+        {isHub && (
+          <section className="bg-brand-muted py-16 sm:py-20">
+            <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
+              <div className="rounded-3xl bg-white p-6 shadow-sm sm:p-10">
+                <span className="font-dm text-sm font-semibold uppercase tracking-[0.22em] text-brand-gold">Case Study</span>
+                <h2 className="mt-3 font-fraunces text-2xl font-bold text-brand-blue-deep sm:text-3xl">Enterprise Cleaning Corp</h2>
+                <p className="mt-3 font-dm text-base leading-relaxed text-gray-600">
+                  A commercial cleaning company serving Massachusetts, Rhode Island, and New Hampshire.
+                </p>
+                <dl className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2">
+                  <div className="rounded-2xl bg-brand-muted p-5">
+                    <dt className="font-dm text-sm font-semibold text-gray-600">Local lead growth</dt>
+                    <dd className="mt-1 font-fraunces text-4xl font-bold text-brand-blue-deep">+185%</dd>
+                  </div>
+                  <div className="rounded-2xl bg-brand-muted p-5">
+                    <dt className="font-dm text-sm font-semibold text-gray-600">Local search rankings</dt>
+                    <dd className="mt-1 font-fraunces text-4xl font-bold text-brand-blue-deep">Top 3</dd>
+                  </div>
+                </dl>
+                <Link href="/case-studies/enterprise-cleaning-corp" className="mt-6 inline-flex items-center gap-2 font-dm font-bold text-brand-blue-mid underline-offset-4 hover:underline">
+                  Read the Enterprise Cleaning Corp case study <FiArrowRight />
+                </Link>
+              </div>
+            </div>
+          </section>
+        )}
+
         {/* ── SERVICE AREA ──────────────────────────────────────────── */}
         <section className="bg-brand-surface py-16 sm:py-20">
           <div className="mx-auto max-w-4xl px-4 text-center sm:px-6 lg:px-8">
@@ -257,6 +306,24 @@ export default function HomeServicesPage({ page }: { page: HomeServicePage }) {
                   </summary>
                   <p className="mt-3 font-dm text-[15px] leading-relaxed text-gray-600 sm:text-base">{faq.a}</p>
                 </details>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* ── GUIDES ────────────────────────────────────────────────── */}
+        <section className="bg-brand-surface pt-16 sm:pt-20">
+          <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
+            <h2 className="text-center font-fraunces text-3xl font-bold text-brand-blue-deep">Guides for Contractors</h2>
+            <div className={`mt-8 grid grid-cols-1 gap-3 sm:grid-cols-2 ${isHub ? "pb-16 sm:pb-20" : ""}`}>
+              {guides.map((g) => (
+                <Link
+                  key={g.href}
+                  href={g.href}
+                  className="flex items-center justify-between gap-3 rounded-xl border border-brand-border px-5 py-4 font-dm font-semibold text-brand-blue-deep transition-colors hover:border-brand-gold hover:bg-brand-gold-dim"
+                >
+                  {g.name} <FiArrowRight className="flex-shrink-0 text-brand-gold" />
+                </Link>
               ))}
             </div>
           </div>

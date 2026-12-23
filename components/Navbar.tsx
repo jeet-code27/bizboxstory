@@ -20,6 +20,7 @@ const navLinks = [
       { name: "Google & Facebook Ads", href: "/services/google-facebook-ads" },
       { name: "Graphic / Website Design", href: "/services/graphic-website-design" },
       { name: "SEO Services", href: "/services/seo-services" },
+      { name: "AI Search Optimization", href: "/services/ai-search-optimization" },
       { name: "Google My Business", href: "/services/google-my-business" },
       { name: "Social Media Management", href: "/services/social-media-management" },
       { name: "Brand Presence & Consulting", href: "/services/brand-presence-consulting" },
