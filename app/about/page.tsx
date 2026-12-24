@@ -626,6 +626,14 @@ export default function AboutPage() {
                 </p>
               </div>
 
+              <Link
+                href="/shay-mehta"
+                className="mt-6 inline-flex items-center gap-2 font-dm font-semibold text-brand-blue-mid hover:text-brand-gold transition-colors group"
+              >
+                More about Shailesh (Shay) Mehta
+                <FiArrowRight className="group-hover:translate-x-1 transition-transform" />
+              </Link>
+
               {/* Tags */}
               <div className="mt-8 flex flex-wrap gap-2">
                 {["SEO & PPC", "Social Media", "Content Marketing", "Google Ads", "Brand Strategy"].map(

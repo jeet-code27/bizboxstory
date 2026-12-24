@@ -19,15 +19,15 @@ import {
 import { FaInstagram } from 'react-icons/fa6';
 
 export const metadata = {
-  title: 'Shay Mehta - Founder & CEO | BizBox Story',
-  description: 'Learn more about Shay Mehta, Founder & CEO of BizBox Story, a digital marketing agency built for US businesses in restricted and underserved niches.',
+  title: 'Shailesh (Shay) Mehta - Founder & CEO | BizBox Story',
+  description: 'Learn more about Shailesh (Shay) Mehta, Founder & CEO of BizBox Story, a digital marketing agency built for US businesses in restricted and underserved niches.',
   keywords: 'Shay Mehta, Founder BizBox Story, SEO expert for dispensaries, digital marketing for chiropractic, pest control marketing expert, US business marketing, BizBox Story CEO',
   alternates: {
     canonical: 'https://bizboxstory.com/shay-mehta',
   },
   openGraph: {
-    title: 'Shay Mehta - Founder & CEO | BizBox Story',
-    description: 'Learn more about Shay Mehta, Founder & CEO of BizBox Story, a digital marketing agency built for US businesses in restricted and underserved niches.',
+    title: 'Shailesh (Shay) Mehta - Founder & CEO | BizBox Story',
+    description: 'Learn more about Shailesh (Shay) Mehta, Founder & CEO of BizBox Story, a digital marketing agency built for US businesses in restricted and underserved niches.',
     url: 'https://bizboxstory.com/shay-mehta',
     type: 'profile',
     images: [
@@ -35,14 +35,14 @@ export const metadata = {
         url: '/images/shay-mehta-hero-section.png',
         width: 800,
         height: 600,
-        alt: 'Shay Mehta - Founder & CEO of BizBox Story',
+        alt: 'Shailesh (Shay) Mehta - Founder & CEO of BizBox Story',
       }
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Shay Mehta - Founder & CEO | BizBox Story',
-    description: 'Learn more about Shay Mehta, Founder & CEO of BizBox Story, a digital marketing agency built for US businesses in restricted and underserved niches.',
+    title: 'Shailesh (Shay) Mehta - Founder & CEO | BizBox Story',
+    description: 'Learn more about Shailesh (Shay) Mehta, Founder & CEO of BizBox Story, a digital marketing agency built for US businesses in restricted and underserved niches.',
     images: ['/images/shay-mehta-hero-section.png'],
   }
 };
@@ -98,9 +98,29 @@ const PROTOCOL_STEPS = [
   },
 ];
 
+const profileSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'ProfilePage',
+  url: 'https://bizboxstory.com/shay-mehta',
+  mainEntity: {
+    '@type': 'Person',
+    name: 'Shailesh (Shay) Mehta',
+    alternateName: ['Shay Mehta', 'Shailesh Mehta'],
+    jobTitle: 'Founder & CEO',
+    image: 'https://bizboxstory.com/images/shay-mehta-hero-section.png',
+    url: 'https://bizboxstory.com/shay-mehta',
+    worksFor: { '@type': 'Organization', '@id': 'https://bizboxstory.com/#organization', name: 'BizBox Story' },
+    sameAs: ['https://shaymehta.com/', 'https://www.instagram.com/sayitlikeshay'],
+  },
+};
+
 export default function ShayMehtaPage() {
   return (
     <main className="min-h-screen bg-brand-surface pt-32 pb-20">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(profileSchema) }}
+      />
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         
         <Link href="/" className="inline-flex items-center text-brand-gold font-dm font-bold hover:text-brand-gold-light transition-colors mb-8">
@@ -131,7 +151,7 @@ export default function ShayMehtaPage() {
             <div className="w-28 h-28 sm:w-36 sm:h-36 md:w-40 md:h-40 rounded-full border-4 border-white shadow-xl -mt-14 sm:-mt-18 md:-mt-20 overflow-hidden mb-8 relative z-10 mx-auto sm:mx-0 sm:mr-auto bg-brand-surface">
               <Image 
                 src="/images/shay-mehta-hero-section.png"
-                alt="Shay Mehta"
+                alt="Shailesh (Shay) Mehta"
                 fill
                 className="object-cover object-top"
                 priority
@@ -141,7 +161,7 @@ export default function ShayMehtaPage() {
             {/* Profile Intro Header */}
             <header className="mb-10 border-b border-brand-border pb-8">
               <h1 className="font-fraunces text-3xl sm:text-4xl md:text-5xl font-bold text-brand-blue-deep mb-3">
-                Shay Mehta
+                Shailesh (Shay) Mehta
               </h1>
               <div className="flex flex-wrap items-center gap-3 sm:gap-4">
                 <p className="text-brand-gold font-dm text-sm sm:text-base md:text-lg font-bold uppercase tracking-wider flex items-center gap-2">
@@ -282,7 +302,7 @@ export default function ShayMehtaPage() {
 
               <div className="prose prose-lg max-w-none font-dm text-gray-600 leading-relaxed space-y-6">
                 <p className="text-lg sm:text-xl text-brand-blue-deep font-fraunces leading-snug">
-                  Shay Mehta is the Founder &amp; CEO of BizBox Story, a digital marketing agency built specifically for US businesses operating in restricted, underserved, and hard-to-market niches — cannabis dispensaries, pest control companies, chiropractic practices, and home services.
+                  Shailesh (Shay) Mehta is the Founder &amp; CEO of BizBox Story, a digital marketing agency built specifically for US businesses operating in restricted, underserved, and hard-to-market niches — cannabis dispensaries, pest control companies, chiropractic practices, and home services.
                 </p>
                 
                 <p>
