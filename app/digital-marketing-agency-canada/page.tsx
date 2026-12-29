@@ -90,9 +90,11 @@ export default function CanadaPage() {
             },
             {
               "@context": "https://schema.org",
-              "@type": "LocalBusiness",
-              "name": "BizBox Story - Canada",
-              "url": "https://bizboxstory.com/ca",
+              "@type": "Service",
+              "name": "Digital Marketing Services in Canada",
+              "serviceType": "Digital marketing",
+              "url": "https://bizboxstory.com/digital-marketing-agency-canada",
+              "provider": { "@type": "Organization", "@id": "https://bizboxstory.com/#organization", "name": "BizBox Story" },
               "description": "Top digital marketing agency serving Canada.",
               "areaServed": {
                 "@type": "Country",

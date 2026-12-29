@@ -119,23 +119,12 @@ export default function UnitedStatesPage() {
             },
             {
               "@context": "https://schema.org",
-              "@type": "ProfessionalService",
-              "name": "BizBox Story",
+              "@type": "Service",
+              "name": "Digital Marketing Services in the United States",
+              "serviceType": "Digital marketing",
+              "provider": { "@type": "Organization", "@id": "https://bizboxstory.com/#organization", "name": "BizBox Story" },
               "url": "https://bizboxstory.com/digital-marketing-agency-united-states",
-              "logo": "https://bizboxstory.com/images/logo.png",
               "description": "BizBox Story is a top-rated digital marketing agency in the United States offering AI SEO, Google Ads management, Facebook ads, content marketing, and B2B lead generation services for small and medium businesses.",
-              "priceRange": "$$",
-              "telephone": "+1-508-786-8636",
-              "email": "info@bizboxstory.com",
-              "address": {
-                "@type": "PostalAddress",
-                "streetAddress": "1285 Main St",
-                "addressLocality": "Holden",
-                "addressRegion": "MA",
-                "postalCode": "01520",
-                "addressCountry": "US"
-              },
-              "foundingDate": "2018",
               "areaServed": [
                 { "@type": "Country", "name": "United States" },
                 { "@type": "City", "name": "New York" },
@@ -157,11 +146,7 @@ export default function UnitedStatesPage() {
                   { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Content Marketing Agency USA" } },
                   { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "B2B Lead Generation Services USA" } }
                 ]
-              },
-              "sameAs": [
-                "https://www.linkedin.com/company/bizboxstory",
-                "https://www.instagram.com/bizboxstory"
-              ]
+              }
             },
             {
               "@context": "https://schema.org",

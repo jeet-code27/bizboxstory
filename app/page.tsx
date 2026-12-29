@@ -42,24 +42,6 @@ export default function Home() {
                 "target": "https://bizboxstory.com/search?q={search_term_string}",
                 "query-input": "required name=search_term_string"
               }
-            },
-            {
-              "@context": "https://schema.org",
-              "@type": "LocalBusiness",
-              "name": "BizBox Story",
-              "url": "https://bizboxstory.com",
-              "description": "Digital marketing agency offering SEO, Google Ads, content marketing, and lead generation.",
-              "image": "https://bizboxstory.com/images/logo.png",
-              "telephone": "+1-508-786-8636",
-              "email": "info@bizboxstory.com",
-              "address": {
-                "@type": "PostalAddress",
-                "streetAddress": "1285 Main St",
-                "addressLocality": "Holden",
-                "addressRegion": "MA",
-                "postalCode": "01520",
-                "addressCountry": "US"
-              }
             }
           ]),
         }}

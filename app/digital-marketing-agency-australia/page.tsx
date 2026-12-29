@@ -89,9 +89,11 @@ export default function AustraliaPage() {
             },
             {
               "@context": "https://schema.org",
-              "@type": "LocalBusiness",
-              "name": "BizBox Story - Australia",
-              "url": "https://bizboxstory.com/au",
+              "@type": "Service",
+              "name": "Digital Marketing Services in Australia",
+              "serviceType": "Digital marketing",
+              "url": "https://bizboxstory.com/digital-marketing-agency-australia",
+              "provider": { "@type": "Organization", "@id": "https://bizboxstory.com/#organization", "name": "BizBox Story" },
               "description": "Top digital marketing agency serving Australia.",
               "areaServed": {
                 "@type": "Country",

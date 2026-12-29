@@ -95,9 +95,11 @@ export default function DubaiPage() {
             },
             {
               "@context": "https://schema.org",
-              "@type": "LocalBusiness",
-              "name": "BizBox Story - Dubai",
-              "url": "https://bizboxstory.com/ae",
+              "@type": "Service",
+              "name": "Digital Marketing Services in Dubai",
+              "serviceType": "Digital marketing",
+              "url": "https://bizboxstory.com/digital-marketing-agency-dubai",
+              "provider": { "@type": "Organization", "@id": "https://bizboxstory.com/#organization", "name": "BizBox Story" },
               "description": "Top digital marketing agency serving Dubai and the UAE.",
               "areaServed": {
                 "@type": "Country",

@@ -58,9 +58,11 @@ export default function UnitedKingdomPage() {
             },
             {
               "@context": "https://schema.org",
-              "@type": "LocalBusiness",
-              "name": "BizBox Story - UK",
+              "@type": "Service",
+              "name": "Digital Marketing Services in the UK",
+              "serviceType": "Digital marketing",
               "url": "https://bizboxstory.com/uk",
+              "provider": { "@type": "Organization", "@id": "https://bizboxstory.com/#organization", "name": "BizBox Story" },
               "description": "Top digital marketing agency serving the United Kingdom.",
               "areaServed": {
                 "@type": "Country",
