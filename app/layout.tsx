@@ -80,7 +80,8 @@ const organizationSchema = {
     "https://www.facebook.com/bizboxstory",
     "https://twitter.com/bizboxstory",
     "https://www.instagram.com/bizboxstory/",
-    "https://www.linkedin.com/company/bizboxstory"
+    "https://www.linkedin.com/company/bizboxstory",
+    "https://www.youtube.com/channel/UCe9JMzeUCb1X1AtLnQgn0Bw"
   ]
 };
 

@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { FaFacebookF, FaInstagram, FaXTwitter, FaLinkedinIn } from "react-icons/fa6";
+import { FaFacebookF, FaInstagram, FaXTwitter, FaLinkedinIn, FaYoutube } from "react-icons/fa6";
 import { FiMail, FiPhone } from "react-icons/fi";
 
 const servicesLinks = [
@@ -112,6 +112,9 @@ export default function Footer() {
               </a>
               <a href="https://www.linkedin.com/company/bizboxstory" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-gray-500 hover:text-brand-gold hover:border-brand-gold/50 transition-all duration-300">
                 <FaLinkedinIn />
+              </a>
+              <a href="https://www.youtube.com/channel/UCe9JMzeUCb1X1AtLnQgn0Bw" aria-label="BizBox Story on YouTube" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-gray-500 hover:text-brand-gold hover:border-brand-gold/50 transition-all duration-300">
+                <FaYoutube />
               </a>
             </div>
           </div>
