@@ -11,6 +11,7 @@ import USAdsCaseStudiesSlider from "@/components/USAdsCaseStudiesSlider";
 import VideoSection from "@/components/VideoSection";
 import WhatsAppIcon from "@/components/WhatsAppIcon";
 import { trackMetaEvent, trackCustomMetaEvent } from "@/lib/metaPixel";
+import { trackLead } from "@/lib/analytics";
 import { 
   FiCheckCircle, 
   FiTrendingUp, 
@@ -127,6 +128,7 @@ export default function USAdsPage() {
 
       if (data.success) {
         // 2. Fire Meta Pixel Lead Event
+        trackLead("US Ads Strategy Audit", { service: leadFormData.serviceNeeded });
         trackMetaEvent("Lead", {
           content_name: "US Ads Strategy Audit Form",
           value: 0.00,
@@ -182,6 +184,7 @@ export default function USAdsPage() {
 
       if (data.success) {
         // 2. Fire Meta Pixel Contact Event
+        trackLead("US Ads Quick Inquiry");
         trackMetaEvent("Contact", {
           content_name: "US Ads Quick Inquiry Form",
         });

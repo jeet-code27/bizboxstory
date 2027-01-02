@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { trackLead } from "@/lib/analytics";
 import { motion } from "framer-motion";
 import {
   FiCheckCircle,
@@ -43,6 +44,7 @@ export default function MarketingStrategyPage() {
       const result = await response.json();
       if (result.success) {
         setIsSubmitted(true);
+        trackLead("Marketing Strategy Call");
       } else {
         console.error("Form submission failed", result);
         alert("Something went wrong. Please try again.");

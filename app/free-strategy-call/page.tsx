@@ -4,6 +4,7 @@ import { useState } from "react";
 import Script from "next/script";
 import Image from "next/image";
 import { trackMetaEvent } from "@/lib/metaPixel";
+import { trackLead } from "@/lib/analytics";
 import { motion } from "framer-motion";
 import {
   FiCheckCircle,
@@ -35,6 +36,7 @@ export default function FreeStrategyCallPage() {
       const result = await response.json();
       if (result.success) {
         setIsSubmitted(true);
+        trackLead("Free Strategy Call");
         trackMetaEvent("Lead", {
           content_name: "Free Strategy Call Lead Form",
         });

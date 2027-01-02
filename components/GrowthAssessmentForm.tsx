@@ -4,6 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { FiArrowRight, FiCheckCircle } from "react-icons/fi";
 import { trackMetaEvent } from "@/lib/metaPixel";
+import { trackLead } from "@/lib/analytics";
 import { homeServiceTrades } from "@/lib/homeServices";
 
 const inputClass =
@@ -34,6 +35,7 @@ export default function GrowthAssessmentForm({ trade = "" }: { trade?: string })
       const result = await response.json();
       if (result.success) {
         setIsSubmitted(true);
+        trackLead("Home-Service Growth Assessment", { trade: String(formData.get("trade")) });
         trackMetaEvent("Lead", {
           content_name: "Home-Service Growth Assessment",
           content_category: String(formData.get("trade")),

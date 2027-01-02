@@ -25,6 +25,7 @@ import { useCallback, useEffect } from "react";
 import Script from "next/script";
 import Image from "next/image";
 import { trackMetaEvent } from "@/lib/metaPixel";
+import { trackLead } from "@/lib/analytics";
 
 /* ── Testimonials Data ─────────────────────────────────────────── */
 const testimonials = [
@@ -229,6 +230,7 @@ export default function ContactPage() {
       const result = await response.json();
       if (result.success) {
         setSubmitted(true);
+        trackLead("Contact Page");
         trackMetaEvent("Contact", {
           content_name: "Contact Us Page Inquiry",
           business: formState.business || "General",

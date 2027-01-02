@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { FaStar } from "react-icons/fa6";
 import { FiArrowRight, FiChevronDown, FiChevronRight, FiMapPin, FiPhone } from "react-icons/fi";
 import GrowthAssessmentForm from "@/components/GrowthAssessmentForm";
 import {
@@ -24,6 +25,25 @@ const commitments = [
   { title: "You Own Your Accounts", desc: "Your website, Google Business Profile, and ad accounts stay in your business's name." },
   { title: "No Hidden Fees", desc: "Your proposal lists what's included each month, with ad spend kept separate." },
   { title: "Monthly Review", desc: "We go through results with you every month and agree on what comes next." },
+];
+
+// Word-for-word excerpts of the Google reviews shown in full on /reviews.
+const reviews = [
+  {
+    name: "Prateek Jain",
+    role: "Local Service Provider, India",
+    quote: "They rebuilt my landing pages, optimized my Google Business Profile for local SEO, and created a targeted ad campaign that actually converts. In just 3 months, my cost per lead dropped by 65% and my conversion rate tripled!",
+  },
+  {
+    name: "Erica Jackson",
+    role: "Founder, Steady English Academy, USA",
+    quote: "Plus Shay has lived in USA so language, culture etc. and understanding my business was never a problem",
+  },
+  {
+    name: "Narender Kumar",
+    role: "Owner, The Hive Cafe, India",
+    quote: "Our cafe social media is taken care by BizBox Story, they set up our Instagram, Facebook and got us group bookings and increase sales, their work on Google business profile got us a lot of visibility and orders.",
+  },
 ];
 
 function buildSchema(page: HomeServicePage) {
@@ -246,33 +266,59 @@ export default function HomeServicesPage({ page }: { page: HomeServicePage }) {
           </section>
         )}
 
-        {/* ── CASE STUDY ────────────────────────────────────────────── */}
+        {/* ── REVIEWS ───────────────────────────────────────────────── */}
         {isHub && (
-          <section className="bg-brand-muted py-16 sm:py-20">
-            <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
-              <div className="rounded-3xl bg-white p-6 shadow-sm sm:p-10">
-                <span className="font-dm text-sm font-semibold uppercase tracking-[0.22em] text-brand-gold">Case Study</span>
-                <h2 className="mt-3 font-fraunces text-2xl font-bold text-brand-blue-deep sm:text-3xl">Enterprise Cleaning Corp</h2>
-                <p className="mt-3 font-dm text-base leading-relaxed text-gray-600">
-                  A commercial cleaning company serving Massachusetts, Rhode Island, and New Hampshire.
-                </p>
-                <dl className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2">
-                  <div className="rounded-2xl bg-brand-muted p-5">
-                    <dt className="font-dm text-sm font-semibold text-gray-600">Local lead growth</dt>
-                    <dd className="mt-1 font-fraunces text-4xl font-bold text-brand-blue-deep">+185%</dd>
-                  </div>
-                  <div className="rounded-2xl bg-brand-muted p-5">
-                    <dt className="font-dm text-sm font-semibold text-gray-600">Local search rankings</dt>
-                    <dd className="mt-1 font-fraunces text-4xl font-bold text-brand-blue-deep">Top 3</dd>
-                  </div>
-                </dl>
-                <Link href="/case-studies/enterprise-cleaning-corp" className="mt-6 inline-flex items-center gap-2 font-dm font-bold text-brand-blue-mid underline-offset-4 hover:underline">
-                  Read the Enterprise Cleaning Corp case study <FiArrowRight />
+          <section className="bg-brand-surface py-16 sm:py-20">
+            <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+              <SectionHeading eyebrow="Google Reviews" title="What Our Clients Say" />
+              <ul className="grid grid-cols-1 gap-5 lg:grid-cols-3">
+                {reviews.map((r) => (
+                  <li key={r.name} className="flex flex-col rounded-2xl border border-brand-border bg-white p-6 shadow-sm">
+                    <div role="img" aria-label="5 out of 5 stars" className="flex gap-1 text-brand-gold">
+                      {[1, 2, 3, 4, 5].map((n) => (
+                        <FaStar key={n} className="h-4 w-4" />
+                      ))}
+                    </div>
+                    <blockquote className="mt-4 flex-1 font-dm text-[15px] leading-relaxed text-gray-600">&ldquo;{r.quote}&rdquo;</blockquote>
+                    <p className="mt-5 font-dm font-bold text-brand-blue-deep">{r.name}</p>
+                    <p className="font-dm text-sm text-gray-600">{r.role}</p>
+                  </li>
+                ))}
+              </ul>
+              <p className="mt-8 text-center">
+                <Link href="/reviews" className="inline-flex items-center gap-2 font-dm font-bold text-brand-blue-mid underline-offset-4 hover:underline">
+                  Read all client reviews <FiArrowRight />
                 </Link>
-              </div>
+              </p>
             </div>
           </section>
         )}
+
+        {/* ── CASE STUDY ────────────────────────────────────────────── */}
+        <section className="bg-brand-muted py-16 sm:py-20">
+          <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
+            <div className="rounded-3xl bg-white p-6 shadow-sm sm:p-10">
+              <span className="font-dm text-sm font-semibold uppercase tracking-[0.22em] text-brand-gold">Case Study</span>
+              <h2 className="mt-3 font-fraunces text-2xl font-bold text-brand-blue-deep sm:text-3xl">Enterprise Cleaning Corp</h2>
+              <p className="mt-3 font-dm text-base leading-relaxed text-gray-600">
+                A commercial cleaning company serving Massachusetts, Rhode Island, and New Hampshire.
+              </p>
+              <dl className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2">
+                <div className="rounded-2xl bg-brand-muted p-5">
+                  <dt className="font-dm text-sm font-semibold text-gray-600">Local lead growth</dt>
+                  <dd className="mt-1 font-fraunces text-4xl font-bold text-brand-blue-deep">+185%</dd>
+                </div>
+                <div className="rounded-2xl bg-brand-muted p-5">
+                  <dt className="font-dm text-sm font-semibold text-gray-600">Local search rankings</dt>
+                  <dd className="mt-1 font-fraunces text-4xl font-bold text-brand-blue-deep">Top 3</dd>
+                </div>
+              </dl>
+              <Link href="/case-studies/enterprise-cleaning-corp" className="mt-6 inline-flex items-center gap-2 font-dm font-bold text-brand-blue-mid underline-offset-4 hover:underline">
+                Read the Enterprise Cleaning Corp case study <FiArrowRight />
+              </Link>
+            </div>
+          </div>
+        </section>
 
         {/* ── SERVICE AREA ──────────────────────────────────────────── */}
         <section className="bg-brand-surface py-16 sm:py-20">
