@@ -6,6 +6,7 @@ import Footer from "@/components/Footer";
 import FloatingWhatsApp from "@/components/FloatingWhatsApp";
 import NoScrollOnNav from "@/components/NoScrollOnNav";
 import MetaPixel from "@/components/MetaPixel";
+import GoogleAnalytics from "@/components/GoogleAnalytics";
 import FounderNoteModal from "@/components/FounderNoteModal";
 
 const fraunces = Fraunces({
@@ -101,6 +102,7 @@ export default function RootLayout({
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }}
         />
+        <GoogleAnalytics />
         <MetaPixel />
         <NoScrollOnNav />
         <Navbar />
