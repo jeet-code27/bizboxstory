@@ -24,7 +24,7 @@ export default function FreeStrategyCallPage() {
     
     const formData = new FormData(e.currentTarget);
     formData.append("access_key", "d2be3617-99b0-4a71-8da8-874ddb392790");
-    formData.append("subject", "New Free Strategy Call Request - Bizbox Story");
+    formData.append("subject", "New Free Strategy Call Request - BizBox Story");
 
     try {
       const response = await fetch("https://api.web3forms.com/submit", {

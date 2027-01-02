@@ -159,7 +159,7 @@ export default function SmaranaCaseStudy() {
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
           <FiUsers className="w-12 h-12 text-brand-gold mx-auto mb-8 opacity-50" />
           <blockquote className="font-fraunces text-2xl sm:text-3xl leading-relaxed text-brand-blue-deep italic mb-10">
-            &quot;From zero to 5,000 downloads — Biz Box Story built the engine that keeps growing. The combination of performance ads and SEO content gave us visibility we couldn&apos;t have achieved alone.&quot;
+            &quot;From zero to 5,000 downloads — BizBox Story built the engine that keeps growing. The combination of performance ads and SEO content gave us visibility we couldn&apos;t have achieved alone.&quot;
           </blockquote>
           <div className="font-dm">
             <p className="font-bold text-gray-900 text-lg">Smarana App Team</p>

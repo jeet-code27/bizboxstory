@@ -224,7 +224,7 @@ export default function TorchCannabisPage() {
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
           <FiUsers className="w-12 h-12 text-brand-gold mx-auto mb-8 opacity-50" />
           <blockquote className="font-fraunces text-2xl sm:text-3xl leading-relaxed text-brand-blue-deep italic mb-10">
-            &quot;Biz Box Story helped us create content that actually connected with people. The growth felt natural, the engagement kept compounding, and our brand visibility increased massively in a short time.&quot;
+            &quot;BizBox Story helped us create content that actually connected with people. The growth felt natural, the engagement kept compounding, and our brand visibility increased massively in a short time.&quot;
           </blockquote>
           <div className="font-dm">
             <p className="font-bold text-gray-900 text-lg">Torch Cannabis Team</p>

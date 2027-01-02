@@ -317,7 +317,7 @@ export default function GraphicWebsiteDesignPage() {
                   <span className="text-brand-gold italic">design</span> experience!
                 </>
               }
-              subtitle="Choose Bizbox Story for visually appealing, user-friendly, and brand-consistent designs that resonate with your target market."
+              subtitle="Choose BizBox Story for visually appealing, user-friendly, and brand-consistent designs that resonate with your target market."
             />
           </motion.div>
 

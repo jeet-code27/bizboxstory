@@ -32,28 +32,28 @@ const testimonials = [
     name: "Ms. Jessica",
     role: "Nirvana DC",
     quote:
-      "Bizbox Story transformed our online presence! Their innovative strategies and dedicated team took our brand to new heights. We've seen remarkable growth and engagement since partnering with them. Highly recommend their services!",
+      "BizBox Story transformed our online presence! Their innovative strategies and dedicated team took our brand to new heights. We've seen remarkable growth and engagement since partnering with them. Highly recommend their services!",
     initials: "JN",
   },
   {
     name: "Ms. Shuchi Singh",
     role: "Saabanvali",
     quote:
-      "I have used Biz Box Story's services in setting up the website for my beauty brand, Saabanvali. The team has been meticulous with timelines, and the quality of work has been more than satisfactory. Very happy with the services.",
+      "I have used BizBox Story's services in setting up the website for my beauty brand, Saabanvali. The team has been meticulous with timelines, and the quality of work has been more than satisfactory. Very happy with the services.",
     initials: "SS",
   },
   {
     name: "Mr. Narender Kumar",
     role: "Hive Cafe",
     quote:
-      "Our Hive cafe's social media is taken care by Biz Box Story, they set up our Instagram, Facebook and got us group bookings and increase sales. Their work on Google business profile got us a lot of visibility and orders. They completely designed our menu, outdoor banners, etc.",
+      "Our Hive cafe's social media is taken care by BizBox Story, they set up our Instagram, Facebook and got us group bookings and increase sales. Their work on Google business profile got us a lot of visibility and orders. They completely designed our menu, outdoor banners, etc.",
     initials: "NK",
   },
   {
     name: "English Institute",
     role: "Institute",
     quote:
-      "Our complete digital media is taken care off by Biz Box Story, they do Instagram, Facebook and GMB for us. They made our website and help us with other offline marketing too. Very helpful, Thank you.",
+      "Our complete digital media is taken care off by BizBox Story, they do Instagram, Facebook and GMB for us. They made our website and help us with other offline marketing too. Very helpful, Thank you.",
     initials: "EI",
   },
 ];
@@ -221,7 +221,7 @@ export default function ContactPage() {
         },
         body: JSON.stringify({
           access_key: "d2be3617-99b0-4a71-8da8-874ddb392790",
-          subject: "New Contact Form Submission - Bizbox Story",
+          subject: "New Contact Form Submission - BizBox Story",
           ...formState,
         }),
       });

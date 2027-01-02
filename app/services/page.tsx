@@ -445,7 +445,7 @@ export default function ServicesPage() {
             transition={{ duration: 0.7, delay: 0.3 }}
             className="mt-6 font-dm text-lg sm:text-xl text-white/70 max-w-3xl mx-auto leading-relaxed"
           >
-            Taking your business forward in the digital world — that is our purpose. BizBoxStory is a full-service digital marketing agency helping your brand grow online, whether you are a small startup or an established business.
+            Taking your business forward in the digital world — that is our purpose. BizBox Story is a full-service digital marketing agency helping your brand grow online, whether you are a small startup or an established business.
           </motion.p>
 
           <motion.div

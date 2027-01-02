@@ -66,7 +66,7 @@ const tabs = [
     label: "Our Vision",
     icon: <FiGlobe className="w-5 h-5" />,
     quote: "Empowering brands through innovative marketing solutions.",
-    body: "At Bizbox Story, our vision is to redefine digital marketing by empowering businesses with innovative strategies that drive sustainable growth and foster long-term success.",
+    body: "At BizBox Story, our vision is to redefine digital marketing by empowering businesses with innovative strategies that drive sustainable growth and foster long-term success.",
     points: [
       { icon: <FiZap />, label: "Innovative Leadership" },
       { icon: <FiGlobe />, label: "Global Impact" },
@@ -96,7 +96,7 @@ const tabs = [
     label: "Our Values",
     icon: <FiShield className="w-5 h-5" />,
     quote: "Integrity, creativity, collaboration: our commitment to excellence.",
-    body: "At Bizbox Story, our values guide every decision and action, fostering a culture of integrity, collaboration, and innovation.",
+    body: "At BizBox Story, our values guide every decision and action, fostering a culture of integrity, collaboration, and innovation.",
     points: [
       { icon: <FiShield />, label: "Integrity" },
       { icon: <FiUsers />, label: "Collaboration" },

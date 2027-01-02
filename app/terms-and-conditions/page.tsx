@@ -31,7 +31,7 @@ const sections = [
     content: (
       <>
         <p>
-          Biz Box Story is a digital marketing agency operating from:
+          BizBox Story is a digital marketing agency operating from:
         </p>
         <ul>
           <li>Gurgaon, Haryana, India</li>
@@ -51,7 +51,7 @@ const sections = [
     title: "Acceptance of Terms",
     content: (
       <p>
-        By using this Site or entering into a service agreement with Biz Box Story, you confirm
+        By using this Site or entering into a service agreement with BizBox Story, you confirm
         that you are at least 18 years of age, have the legal capacity to enter into binding
         agreements, and agree to these Terms and our Privacy Policy. These Terms apply to all
         visitors, clients, and anyone who accesses our Site or uses our services.
@@ -66,21 +66,21 @@ const sections = [
       <>
         <h3>3.1 Service Engagement</h3>
         <p>
-          All services provided by Biz Box Story are subject to a separate written agreement or
-          Statement of Work (SOW) signed between the client and Biz Box Story. These Terms form the
+          All services provided by BizBox Story are subject to a separate written agreement or
+          Statement of Work (SOW) signed between the client and BizBox Story. These Terms form the
           general legal framework within which all such agreements operate.
         </p>
         <h3>3.2 Service Modifications</h3>
         <p>
           We reserve the right to modify, suspend, or discontinue any service at any time with
-          reasonable notice to the client. Biz Box Story shall not be liable for any modification,
+          reasonable notice to the client. BizBox Story shall not be liable for any modification,
           suspension, or discontinuation of services.
         </p>
         <h3>3.3 Third-Party Platforms</h3>
         <p>
           Many of our services involve the use of third-party platforms (e.g., Google Ads, Meta,
           LinkedIn, etc.). Your use of those platforms is subject to their respective terms of
-          service. Biz Box Story is not responsible for changes, restrictions, or decisions made by
+          service. BizBox Story is not responsible for changes, restrictions, or decisions made by
           third-party platforms that may affect the results or delivery of our services.
         </p>
       </>
@@ -108,7 +108,7 @@ const sections = [
           </li>
           <li>Not use our services for any unlawful, misleading, or fraudulent purpose.</li>
           <li>
-            Notify Biz Box Story promptly of any changes to their business that may affect the
+            Notify BizBox Story promptly of any changes to their business that may affect the
             services.
           </li>
         </ul>
@@ -124,14 +124,14 @@ const sections = [
         <h3>5.1 Ownership of Deliverables</h3>
         <p>
           Upon receipt of full payment, clients receive a limited, non-exclusive licence to use
-          deliverables created by Biz Box Story. Unless explicitly stated otherwise in a written
-          agreement, Biz Box Story retains all intellectual property rights in all creative works,
+          deliverables created by BizBox Story. Unless explicitly stated otherwise in a written
+          agreement, BizBox Story retains all intellectual property rights in all creative works,
           strategies, processes, and methodologies used or developed during the provision of
           services.
         </p>
         <h3>5.2 Client-Provided Materials</h3>
         <p>
-          Clients grant Biz Box Story a non-exclusive licence to use their logos, trademarks,
+          Clients grant BizBox Story a non-exclusive licence to use their logos, trademarks,
           content, and materials solely for the purpose of performing the agreed services. Clients
           warrant that they have the right to provide such materials and that their use will not
           infringe any third-party rights.
@@ -139,7 +139,7 @@ const sections = [
         <h3>5.3 Site Content</h3>
         <p>
           All content on this Site, including text, graphics, logos, images, and software, is the
-          property of Biz Box Story or its content licensors and is protected by applicable
+          property of BizBox Story or its content licensors and is protected by applicable
           intellectual property laws. Unauthorised use, reproduction, or distribution is strictly
           prohibited.
         </p>
@@ -185,7 +185,7 @@ const sections = [
         <p>
           Digital marketing outcomes are inherently variable and depend on numerous factors beyond
           our control, including platform algorithms, market competition, and client cooperation.
-          Biz Box Story makes no guarantee of specific results such as rankings, traffic,
+          BizBox Story makes no guarantee of specific results such as rankings, traffic,
           conversions, or revenue.
         </p>
         <h3>8.2 Site Disclaimer</h3>
@@ -196,7 +196,7 @@ const sections = [
         </p>
         <h3>8.3 Limitation of Liability</h3>
         <p>
-          To the fullest extent permitted by applicable law, Biz Box Story shall not be liable for
+          To the fullest extent permitted by applicable law, BizBox Story shall not be liable for
           any indirect, incidental, special, consequential, or punitive damages arising out of or
           relating to the use of our services or Site, even if advised of the possibility of such
           damages. Our total aggregate liability shall not exceed the fees paid by the client in the
@@ -211,7 +211,7 @@ const sections = [
     title: "Indemnification",
     content: (
       <p>
-        You agree to indemnify, defend, and hold harmless Biz Box Story, its directors, employees,
+        You agree to indemnify, defend, and hold harmless BizBox Story, its directors, employees,
         and agents from and against any claims, liabilities, damages, losses, or expenses arising
         out of or related to your use of our services, violation of these Terms, or infringement of
         any third-party rights.
@@ -225,7 +225,7 @@ const sections = [
     content: (
       <p>
         Either party may terminate a service engagement in accordance with the terms set out in the
-        applicable SOW or service agreement. Biz Box Story reserves the right to suspend or
+        applicable SOW or service agreement. BizBox Story reserves the right to suspend or
         terminate access to the Site or services immediately if a client breaches these Terms.
         Clauses relating to intellectual property, confidentiality, payment, and limitation of
         liability survive termination.
@@ -261,7 +261,7 @@ const sections = [
     title: "Changes to These Terms",
     content: (
       <p>
-        Biz Box Story reserves the right to update these Terms at any time. Changes will be posted
+        BizBox Story reserves the right to update these Terms at any time. Changes will be posted
         on this Site with an updated effective date. Continued use of our Site or services after
         changes are posted constitutes acceptance of the revised Terms.
       </p>
@@ -305,7 +305,7 @@ export default function TermsAndConditionsPage() {
             name: "Terms and Conditions",
             url: "https://bizboxstory.com/terms-and-conditions",
             description:
-              "Terms and Conditions for Biz Box Story Digital Marketing Agency. Effective June 1, 2026.",
+              "Terms and Conditions for BizBox Story Digital Marketing Agency. Effective June 1, 2026.",
             publisher: {
               "@type": "Organization",
               name: "BizBox Story",
@@ -386,7 +386,7 @@ export default function TermsAndConditionsPage() {
               {/* Welcome card */}
               <div className="bg-brand-gold/5 border border-brand-gold/20 rounded-3xl p-8 mb-10">
                 <p className="font-dm text-gray-700 leading-relaxed text-base">
-                  Welcome to <strong>Biz Box Story</strong>. By accessing or using our website at{" "}
+                  Welcome to <strong>BizBox Story</strong>. By accessing or using our website at{" "}
                   <Link href="/" className="text-brand-gold font-semibold hover:underline">
                     www.bizboxstory.com
                   </Link>{" "}

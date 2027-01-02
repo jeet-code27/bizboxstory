@@ -93,7 +93,7 @@ const servicesIncluded = [
   {
     icon: <FiSearch className="w-7 h-7" />,
     title: "2. SEO CONTENT WRITING",
-    desc: "At Bizbox Story, we're dedicated to driving targeted traffic to your website. Our team of Content writers employs advanced on-page SEO strategies, conducts thorough market research, creates informative and engaging content, and integrates persuasive calls to action (CTAs). We're here to optimize your online presence and boost your digital success.",
+    desc: "At BizBox Story, we're dedicated to driving targeted traffic to your website. Our team of Content writers employs advanced on-page SEO strategies, conducts thorough market research, creates informative and engaging content, and integrates persuasive calls to action (CTAs). We're here to optimize your online presence and boost your digital success.",
   },
   {
     icon: <FiLayout className="w-7 h-7" />,
@@ -103,7 +103,7 @@ const servicesIncluded = [
   {
     icon: <FiSettings className="w-7 h-7" />,
     title: "4. TECHNICAL CONTENT WRITING",
-    desc: "Discover precision in technical writing with our expertise. At Bizbox Story, our skilled team excels in creating clear, concise documentation tailored to your industry needs. From user manuals to software guides, we specialize in delivering accurate content that enhances user experience and boosts comprehension.",
+    desc: "Discover precision in technical writing with our expertise. At BizBox Story, our skilled team excels in creating clear, concise documentation tailored to your industry needs. From user manuals to software guides, we specialize in delivering accurate content that enhances user experience and boosts comprehension.",
   },
   {
     icon: <FiBriefcase className="w-7 h-7" />,
@@ -113,7 +113,7 @@ const servicesIncluded = [
   {
     icon: <FiTrendingUp className="w-7 h-7" />,
     title: "6. PROMOTIONAL WRITING",
-    desc: "Discover our prowess in promotional writing at Bizbox Story. We excel in crafting compelling promotional content that captivates audiences and drives action. With expert copywriting, strategic messaging, and a focus on ROI, we ensure your promotions stand out. Elevate your brand with our proven promotional writing expertise.",
+    desc: "Discover our prowess in promotional writing at BizBox Story. We excel in crafting compelling promotional content that captivates audiences and drives action. With expert copywriting, strategic messaging, and a focus on ROI, we ensure your promotions stand out. Elevate your brand with our proven promotional writing expertise.",
   },
 ];
 
@@ -251,7 +251,7 @@ export default function ContentMarketingPage() {
             transition={{ duration: 0.7, delay: 0.3 }}
             className="mt-7 font-dm text-lg sm:text-xl text-white/65 max-w-3xl mx-auto leading-relaxed"
           >
-            At Bizbox Story, we specialize in creating and managing powerful content marketing strategies that resonate with your target audience and enhance your online presence.
+            At BizBox Story, we specialize in creating and managing powerful content marketing strategies that resonate with your target audience and enhance your online presence.
           </motion.p>
 
           <motion.div

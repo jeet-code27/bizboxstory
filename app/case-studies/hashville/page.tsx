@@ -160,7 +160,7 @@ export default function HashvilleCaseStudy() {
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
           <FiUsers className="w-12 h-12 text-brand-gold mx-auto mb-8 opacity-50" />
           <blockquote className="font-fraunces text-2xl sm:text-3xl leading-relaxed text-brand-blue-deep italic mb-10">
-            &quot;The content Biz Box Story created positioned us as the authority on Gurgaon real estate. The reach numbers blew us away — nearly 400K views with a fraction of a developer's budget.&quot;
+            &quot;The content BizBox Story created positioned us as the authority on Gurgaon real estate. The reach numbers blew us away — nearly 400K views with a fraction of a developer's budget.&quot;
           </blockquote>
           <div className="font-dm">
             <p className="font-bold text-gray-900 text-lg">Hashville Real Estate Team</p>

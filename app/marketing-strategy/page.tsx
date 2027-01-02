@@ -32,7 +32,7 @@ export default function MarketingStrategyPage() {
     
     const formData = new FormData(e.currentTarget);
     formData.append("access_key", "d2be3617-99b0-4a71-8da8-874ddb392790");
-    formData.append("subject", "New Marketing Strategy Call Request - Bizbox Story");
+    formData.append("subject", "New Marketing Strategy Call Request - BizBox Story");
 
     try {
       const response = await fetch("https://api.web3forms.com/submit", {
@@ -89,7 +89,7 @@ export default function MarketingStrategyPage() {
                 </div>
                 <div>
                   <h4 className="font-dm font-bold text-brand-ink">Shay Mehta</h4>
-                  <p className="font-dm text-xs text-gray-500 font-semibold mb-1">Owner, Bizbox Story</p>
+                  <p className="font-dm text-xs text-gray-500 font-semibold mb-1">Owner, BizBox Story</p>
                   <div className="flex items-center gap-3 text-xs font-dm">
                     <a href="https://shaymehta.com/" target="_blank" rel="noopener noreferrer" className="text-brand-gold hover:underline font-medium">shaymehta.com</a>
                     <span className="text-gray-300">|</span>

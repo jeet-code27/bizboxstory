@@ -30,7 +30,7 @@ const sections = [
     title: "Who We Are",
     content: (
       <p>
-        Biz Box Story is a digital marketing agency with offices in Gurgaon, Haryana, India and
+        BizBox Story is a digital marketing agency with offices in Gurgaon, Haryana, India and
         Holden, Massachusetts, USA. We act as a <strong>data controller</strong> in respect of
         personal data collected through our Site and as a <strong>data processor</strong> in respect
         of client data shared with us for service delivery.
@@ -163,7 +163,7 @@ const sections = [
     title: "International Data Transfers",
     content: (
       <p>
-        As Biz Box Story operates across India and the United States, your personal data may be
+        As BizBox Story operates across India and the United States, your personal data may be
         transferred between these jurisdictions. We take appropriate measures to ensure such
         transfers comply with applicable data protection laws, including implementing contractual
         safeguards where required.
@@ -329,7 +329,7 @@ export default function PrivacyPolicyPage() {
             name: "Privacy Policy",
             url: "https://bizboxstory.com/privacy-policy",
             description:
-              "Privacy Policy for Biz Box Story Digital Marketing Agency. Effective June 1, 2026.",
+              "Privacy Policy for BizBox Story Digital Marketing Agency. Effective June 1, 2026.",
             publisher: {
               "@type": "Organization",
               name: "BizBox Story",
@@ -410,7 +410,7 @@ export default function PrivacyPolicyPage() {
               {/* Intro card */}
               <div className="bg-brand-gold/5 border border-brand-gold/20 rounded-3xl p-8 mb-10">
                 <p className="font-dm text-gray-700 leading-relaxed text-base">
-                  <strong>Biz Box Story</strong> (&quot;we&quot;, &quot;us&quot;, or &quot;our&quot;)
+                  <strong>BizBox Story</strong> (&quot;we&quot;, &quot;us&quot;, or &quot;our&quot;)
                   is committed to protecting your privacy. This Privacy Policy explains how we
                   collect, use, disclose, and safeguard your personal information when you visit{" "}
                   <Link href="/" className="text-brand-gold font-semibold hover:underline">

@@ -160,7 +160,7 @@ export default function ShopShakunCaseStudy() {
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
           <FiUsers className="w-12 h-12 text-brand-gold mx-auto mb-8 opacity-50" />
           <blockquote className="font-fraunces text-2xl sm:text-3xl leading-relaxed text-brand-blue-deep italic mb-10">
-            &quot;Biz Box Story helped us build a real audience that actually buys. The content felt authentically us — and the numbers proved it. Thousands of new followers in a single month was beyond what we expected.&quot;
+            &quot;BizBox Story helped us build a real audience that actually buys. The content felt authentically us — and the numbers proved it. Thousands of new followers in a single month was beyond what we expected.&quot;
           </blockquote>
           <div className="font-dm">
             <p className="font-bold text-gray-900 text-lg">Shop Shakun Team</p>

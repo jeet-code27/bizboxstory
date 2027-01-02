@@ -16,7 +16,7 @@ const allReviews = [
     badge: "Google Review",
     stats: "7 reviews",
     title: "Finally Found a Digital Marketing Agency That Delivers Results!",
-    review: "I spent months struggling to get my small business visible online. My website traffic was nonexistent, and I was barely getting any leads through social media. That all changed when I partnered with Biz Box Story's digital team! Within 60 days, they completely transformed my online presence. Their SEO services got my website ranking on the first page of Google for my target keywords, and their social media marketing strategy increased my Instagram engagement by 340%. The content creation team understood my brand voice perfectly. If you're looking for the best digital marketing agency that actually understands small business needs and delivers measurable ROI, Biz Box Story is the answer. Highly recommend their services!",
+    review: "I spent months struggling to get my small business visible online. My website traffic was nonexistent, and I was barely getting any leads through social media. That all changed when I partnered with BizBox Story's digital team! Within 60 days, they completely transformed my online presence. Their SEO services got my website ranking on the first page of Google for my target keywords, and their social media marketing strategy increased my Instagram engagement by 340%. The content creation team understood my brand voice perfectly. If you're looking for the best digital marketing agency that actually understands small business needs and delivers measurable ROI, BizBox Story is the answer. Highly recommend their services!",
     category: "SEO & Web Development"
   },
   {
@@ -42,7 +42,7 @@ const allReviews = [
     badge: "Google Review",
     stats: "4 reviews",
     title: "Solved My Lead Generation Problem in Record Time",
-    review: "As a local service provider, I was throwing money at Facebook ads with zero results. Biz Box Story's digital marketing team did a complete audit of my online marketing strategy and identified exactly where I was going wrong. They rebuilt my landing pages, optimized my Google Business Profile for local SEO, and created a targeted ad campaign that actually converts. In just 3 months, my cost per lead dropped by 65% and my conversion rate tripled! Their expertise in both paid advertising and organic search optimization is unmatched. If you need a digital marketing agency that combines strategy with execution, this is your team!",
+    review: "As a local service provider, I was throwing money at Facebook ads with zero results. BizBox Story's digital marketing team did a complete audit of my online marketing strategy and identified exactly where I was going wrong. They rebuilt my landing pages, optimized my Google Business Profile for local SEO, and created a targeted ad campaign that actually converts. In just 3 months, my cost per lead dropped by 65% and my conversion rate tripled! Their expertise in both paid advertising and organic search optimization is unmatched. If you need a digital marketing agency that combines strategy with execution, this is your team!",
     category: "Lead Gen & Local SEO"
   },
   {
@@ -55,7 +55,7 @@ const allReviews = [
     badge: "Google Review",
     stats: "1 review · 1 photo",
     attachment: "The Hive Cafe Menu & Outdoor Banners Attached",
-    review: "Our cafe social media is taken care by Biz Box Story, they set up our Instagram, Facebook and got us group bookings and increase sales, their work on Google business profile got us a lot of visibility and orders. They completely designed our menu, outdoor banners, flyers and Zomato/Swiggy ads. They enrolled us on Swiggy platform also.",
+    review: "Our cafe social media is taken care by BizBox Story, they set up our Instagram, Facebook and got us group bookings and increase sales, their work on Google business profile got us a lot of visibility and orders. They completely designed our menu, outdoor banners, flyers and Zomato/Swiggy ads. They enrolled us on Swiggy platform also.",
     category: "Social Media & Branding"
   },
   {
@@ -67,7 +67,7 @@ const allReviews = [
     date: "2 years ago",
     badge: "Google Review",
     stats: "6 reviews",
-    review: "I have used Biz Box Story's services in setting up the website for my beauty brand, Saabanvali. The team has been meticulous with timelines, and the quality of work has been more than satisfactory. Indeed, they are very unlike other agencies! I have outsourced my entire social media and performance marketing to them, which leaves me with more time to focus on other aspects of business. Very happy with the services.",
+    review: "I have used BizBox Story's services in setting up the website for my beauty brand, Saabanvali. The team has been meticulous with timelines, and the quality of work has been more than satisfactory. Indeed, they are very unlike other agencies! I have outsourced my entire social media and performance marketing to them, which leaves me with more time to focus on other aspects of business. Very happy with the services.",
     category: "E-Commerce & Web Design"
   },
   {
@@ -79,7 +79,7 @@ const allReviews = [
     date: "2 months ago",
     badge: "Google Review",
     stats: "1 review",
-    review: "Really happy with the service from BizBoxStory. Their SEO and digital marketing strategies actually helped my website get better visibility and more traffic. The team is friendly, supportive, and easy to work with. Definitely a good choice for website development and online marketing services.",
+    review: "Really happy with the service from BizBox Story. Their SEO and digital marketing strategies actually helped my website get better visibility and more traffic. The team is friendly, supportive, and easy to work with. Definitely a good choice for website development and online marketing services.",
     category: "SEO & Web Development"
   },
   {
