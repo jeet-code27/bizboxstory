@@ -50,6 +50,7 @@ const organizationSchema = {
   "url": "https://bizboxstory.com",
   "@id": "https://bizboxstory.com/#organization",
   "logo": "https://bizboxstory.com/images/logo.png",
+  "image": "https://bizboxstory.com/images/logo.png",
   "email": "info@bizboxstory.com",
   "telephone": "+1-508-786-8636",
   "founder": {
